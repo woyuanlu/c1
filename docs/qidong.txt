@@ -1,0 +1,13 @@
+
+  启动后端服务：
+  cd D:\MyAIProject\ai-resume-optimizer
+  pip install -r requirements.txt
+  python -m backend.database
+  uvicorn backend.main:app --reload --port 8000
+
+  访问 API 文档：http://localhost:8000/docs
+
+  测试注册：
+  curl -X POST http://localhost:8000/api/auth/register \
+    -H "Content-Type: application/json" \
+    -d '{"username":"test","email":"test@example.com","password":"Test123!"}'

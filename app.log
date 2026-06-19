@@ -1,0 +1,1681 @@
+2026-06-02 16:28:01,203 - backend.main - INFO - 正在启动 AI 简历优化助手...
+2026-06-02 16:28:01,206 - backend.main - INFO - 数据库初始化完成
+2026-06-02 16:32:39,283 - passlib.handlers.bcrypt - WARNING - (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "C:\Python314\Lib\site-packages\passlib\handlers\bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+              ^^^^^^^^^^^^^^^^^
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2026-06-02 16:33:39,905 - backend.main - INFO - 正在启动 AI 简历优化助手...
+2026-06-02 16:33:39,922 - backend.main - INFO - 数据库初始化完成
+2026-06-02 16:33:39,923 - backend.main - INFO - 正在关闭 AI 简历优化助手...
+2026-06-02 16:35:14,314 - backend.main - INFO - 正在启动 AI 简历优化助手...
+2026-06-02 16:35:14,318 - backend.main - INFO - 数据库初始化完成
+2026-06-02 16:39:12,808 - backend.main - INFO - 正在启动 AI 简历优化助手...
+2026-06-02 16:39:12,811 - backend.main - INFO - 数据库初始化完成
+2026-06-02 16:39:20,144 - backend.services.auth_service - INFO - 用户注册成功: testuser2026 (ID: 1), 赠送 3 点
+2026-06-02 16:39:20,247 - backend.services.payment_service - INFO - 消费点数: 用户=1, 数量=1, 描述=简历优化: testuser2026_20260602163920
+2026-06-02 16:39:21,223 - httpx - INFO - HTTP Request: POST https://token-plan-cn.xiaomimimo.com/anthropic/messages "HTTP/1.1 404 Not Found"
+2026-06-02 16:39:21,225 - backend.services.llm_service - WARNING - LLM API 返回非 200 状态码: 404, 响应: <html>
+<head><title>404 Not Found</title></head>
+<body>
+<center><h1>404 Not Found</h1></center>
+<hr><center>openresty</center>
+</body>
+</html>
+
+2026-06-02 16:39:21,226 - backend.services.optimize_service - ERROR - 优化过程异常，回滚事务: API 调用失败: 404 - <html>
+<head><title>404 Not Found</title></head>
+<body>
+<center><h1>404 Not Found</h1></center>
+<hr><center>openresty</center>
+</body>
+</html>
+
+2026-06-02 16:47:53,133 - backend.main - INFO - 正在启动 AI 简历优化助手...
+2026-06-02 16:47:53,136 - backend.main - INFO - 数据库初始化完成
+2026-06-02 16:48:42,775 - backend.services.auth_service - INFO - 用户注册成功: testuser2026 (ID: 1), 赠送 3 点
+2026-06-02 16:48:42,835 - backend.services.payment_service - INFO - 消费点数: 用户=1, 数量=1, 描述=简历优化: testuser2026_20260602164842
+2026-06-02 16:48:43,874 - httpx - INFO - HTTP Request: POST https://token-plan-cn.xiaomimimo.com/anthropic/chat/completions "HTTP/1.1 404 Not Found"
+2026-06-02 16:48:43,877 - backend.services.llm_service - WARNING - LLM API 返回非 200 状态码: 404, 响应: <html>
+<head><title>404 Not Found</title></head>
+<body>
+<center><h1>404 Not Found</h1></center>
+<hr><center>openresty</center>
+</body>
+</html>
+
+2026-06-02 16:48:43,877 - backend.services.optimize_service - ERROR - 优化过程异常，回滚事务: API 调用失败: 404 - <html>
+<head><title>404 Not Found</title></head>
+<body>
+<center><h1>404 Not Found</h1></center>
+<hr><center>openresty</center>
+</body>
+</html>
+
+2026-06-02 16:48:43,973 - backend.services.payment_service - INFO - 创建充值订单: ORD20260602164843B891E00D, 用户=1, 套餐=small
+2026-06-02 16:48:44,007 - backend.services.payment_service - INFO - 订单支付成功: ORD20260602164843B891E00D, 充值 10 点
+2026-06-02 16:48:44,118 - httpx - INFO - HTTP Request: POST https://token-plan-cn.xiaomimimo.com/anthropic/chat/completions "HTTP/1.1 404 Not Found"
+2026-06-02 16:48:44,119 - backend.services.llm_service - WARNING - LLM API 返回非 200 状态码: 404, 响应: <html>
+<head><title>404 Not Found</title></head>
+<body>
+<center><h1>404 Not Found</h1></center>
+<hr><center>openresty</center>
+</body>
+</html>
+
+2026-06-02 16:48:44,119 - backend.routers.optimize - ERROR - AI 预检失败: API 调用失败: 404 - <html>
+<head><title>404 Not Found</title></head>
+<body>
+<center><h1>404 Not Found</h1></center>
+<hr><center>openresty</center>
+</body>
+</html>
+
+2026-06-02 16:48:44,697 - backend.services.auth_service - INFO - 用户密码已修改: testuser2026 (ID: 1)
+2026-06-02 16:48:44,729 - backend.services.auth_service - INFO - 用户信息已更新: testuser_updated (ID: 1)
+2026-06-02 16:50:04,392 - backend.services.auth_service - INFO - 用户注册成功: apitest (ID: 2), 赠送 3 点
+2026-06-02 16:50:04,527 - backend.services.payment_service - INFO - 创建充值订单: ORD2026060216500460AF30BB, 用户=2, 套餐=small
+2026-06-02 16:51:51,617 - backend.services.auth_service - INFO - 用户注册成功: finaltest (ID: 3), 赠送 3 点
+2026-06-02 16:51:51,759 - backend.services.payment_service - INFO - 创建充值订单: ORD20260602165151ABB801A3, 用户=3, 套餐=small
+2026-06-02 16:51:51,793 - backend.services.auth_service - INFO - 用户信息已更新: finaltest2 (ID: 3)
+2026-06-02 17:25:54,681 - backend.services.auth_service - INFO - 用户注册成功: knowledge_test (ID: 5), 赠送 3 点
+2026-06-02 17:25:54,690 - httpx - INFO - HTTP Request: POST http://test/api/auth/register "HTTP/1.1 201 Created"
+2026-06-02 17:25:54,993 - backend.services.auth_service - INFO - 用户登录成功: knowledge_test (ID: 5)
+2026-06-02 17:25:54,995 - httpx - INFO - HTTP Request: POST http://test/api/auth/login "HTTP/1.1 200 OK"
+2026-06-02 17:25:55,021 - backend.services.knowledge_service - INFO - 创建知识条目: ID=12, 标题=技术岗简历最佳实践
+2026-06-02 17:25:55,023 - httpx - INFO - HTTP Request: POST http://test/api/knowledge "HTTP/1.1 201 Created"
+2026-06-02 17:25:55,046 - backend.services.knowledge_service - INFO - 创建知识条目: ID=13, 标题=前端开发关键词
+2026-06-02 17:25:55,048 - httpx - INFO - HTTP Request: POST http://test/api/knowledge "HTTP/1.1 201 Created"
+2026-06-02 17:25:55,065 - backend.services.knowledge_service - INFO - 创建知识条目: ID=14, 标题=前端工程师优化案例
+2026-06-02 17:25:55,066 - httpx - INFO - HTTP Request: POST http://test/api/knowledge "HTTP/1.1 201 Created"
+2026-06-02 17:25:55,078 - httpx - INFO - HTTP Request: GET http://test/api/knowledge/list "HTTP/1.1 200 OK"
+2026-06-02 17:25:55,090 - httpx - INFO - HTTP Request: GET http://test/api/knowledge/list?category=industry_practice "HTTP/1.1 200 OK"
+2026-06-02 17:25:55,099 - httpx - INFO - HTTP Request: GET http://test/api/knowledge/list?category=jd_keyword "HTTP/1.1 200 OK"
+2026-06-02 17:25:55,108 - httpx - INFO - HTTP Request: GET http://test/api/knowledge/list?category=optimization_case "HTTP/1.1 200 OK"
+2026-06-02 17:25:55,118 - httpx - INFO - HTTP Request: GET http://test/api/knowledge/list?keyword=STAR "HTTP/1.1 200 OK"
+2026-06-02 17:25:55,129 - httpx - INFO - HTTP Request: GET http://test/api/knowledge/list?keyword=%E5%89%8D%E7%AB%AF "HTTP/1.1 200 OK"
+2026-06-02 17:25:55,137 - httpx - INFO - HTTP Request: GET http://test/api/knowledge/list?keyword=React "HTTP/1.1 200 OK"
+2026-06-02 17:25:55,153 - httpx - INFO - HTTP Request: GET http://test/api/knowledge/stats "HTTP/1.1 200 OK"
+2026-06-02 17:25:55,174 - backend.services.knowledge_service - INFO - 更新知识条目: ID=12
+2026-06-02 17:25:55,176 - httpx - INFO - HTTP Request: PUT http://test/api/knowledge/12 "HTTP/1.1 200 OK"
+2026-06-02 17:25:55,194 - backend.services.knowledge_service - INFO - 删除知识条目: ID=14
+2026-06-02 17:25:55,195 - httpx - INFO - HTTP Request: DELETE http://test/api/knowledge/14 "HTTP/1.1 204 No Content"
+2026-06-02 23:23:39,791 - backend.services.auth_service - INFO - 用户注册成功: admin (ID: 6), 赠送 3 点
+2026-06-02 23:24:00,034 - backend.services.auth_service - INFO - 用户登录成功: admin (ID: 6)
+2026-06-02 23:28:03,566 - backend.main - INFO - 正在启动 AI 简历优化助手...
+2026-06-02 23:28:03,572 - backend.main - INFO - 数据库初始化完成
+2026-06-02 23:29:13,548 - backend.services.auth_service - INFO - 用户登录成功: admin (ID: 6)
+2026-06-02 23:29:52,806 - backend.main - INFO - 正在启动 AI 简历优化助手...
+2026-06-02 23:29:52,810 - backend.main - INFO - 数据库初始化完成
+2026-06-02 23:35:06,355 - backend.routers.jobs - INFO - 用户 admin 搜索岗位: query=前端工程师
+2026-06-02 23:36:32,743 - httpx - INFO - HTTP Request: POST https://token-plan-cn.xiaomimimo.com/anthropic/chat/completions "HTTP/1.1 404 Not Found"
+2026-06-02 23:36:32,749 - backend.services.llm_service - WARNING - LLM API 返回非 200 状态码: 404, 响应: <html>
+<head><title>404 Not Found</title></head>
+<body>
+<center><h1>404 Not Found</h1></center>
+<hr><center>openresty</center>
+</body>
+</html>
+
+2026-06-02 23:36:32,752 - backend.routers.optimize - ERROR - AI 预检失败: API 调用失败: 404 - <html>
+<head><title>404 Not Found</title></head>
+<body>
+<center><h1>404 Not Found</h1></center>
+<hr><center>openresty</center>
+</body>
+</html>
+
+2026-06-02 23:40:14,892 - backend.services.payment_service - INFO - 创建充值订单: ORD202606022340148A5F620A, 用户=6, 套餐=small
+2026-06-02 23:40:16,739 - backend.services.payment_service - INFO - 订单支付成功: ORD202606022340148A5F620A, 充值 10 点
+2026-06-02 23:41:51,398 - backend.routers.optimize - INFO - 收到图片文件: b136621c-9010-4a70-8862-1c2351f43790.png, 类型: image/png, 大小: 431870 bytes
+2026-06-02 23:41:51,402 - backend.services.ocr_service - INFO - 开始 OCR 识别，图片大小: 421.7KB
+2026-06-02 23:41:53,426 - httpx - INFO - HTTP Request: POST https://token-plan-cn.xiaomimimo.com/anthropic/chat/completions "HTTP/1.1 404 Not Found"
+2026-06-02 23:41:53,431 - backend.services.ocr_service - ERROR - OCR API 返回非 200 状态码: 404, 响应: <html>
+<head><title>404 Not Found</title></head>
+<body>
+<center><h1>404 Not Found</h1></center>
+<hr><center>openresty</center>
+</body>
+</html>
+
+2026-06-02 23:41:53,434 - backend.routers.optimize - ERROR - OCR 识别失败: OCR API 调用失败: 404
+2026-06-02 23:43:46,090 - backend.routers.optimize - INFO - 收到图片文件: b136621c-9010-4a70-8862-1c2351f43790.png, 类型: image/png, 大小: 431870 bytes
+2026-06-02 23:43:46,094 - backend.services.ocr_service - INFO - 开始 OCR 识别，图片大小: 421.7KB
+2026-06-02 23:43:47,448 - httpx - INFO - HTTP Request: POST https://token-plan-cn.xiaomimimo.com/anthropic/chat/completions "HTTP/1.1 404 Not Found"
+2026-06-02 23:43:47,450 - backend.services.ocr_service - ERROR - OCR API 返回非 200 状态码: 404, 响应: <html>
+<head><title>404 Not Found</title></head>
+<body>
+<center><h1>404 Not Found</h1></center>
+<hr><center>openresty</center>
+</body>
+</html>
+
+2026-06-02 23:43:47,451 - backend.routers.optimize - ERROR - OCR 识别失败: OCR API 调用失败: 404
+2026-06-02 23:50:20,638 - httpx - INFO - HTTP Request: POST https://token-plan-cn.xiaomimimo.com/anthropic/chat/completions "HTTP/1.1 404 Not Found"
+2026-06-02 23:50:20,641 - backend.services.llm_service - WARNING - LLM API 返回非 200 状态码: 404, 响应: <html>
+<head><title>404 Not Found</title></head>
+<body>
+<center><h1>404 Not Found</h1></center>
+<hr><center>openresty</center>
+</body>
+</html>
+
+2026-06-02 23:50:20,641 - backend.routers.optimize - ERROR - AI 预检失败: API 调用失败: 404 - <html>
+<head><title>404 Not Found</title></head>
+<body>
+<center><h1>404 Not Found</h1></center>
+<hr><center>openresty</center>
+</body>
+</html>
+
+2026-06-02 23:50:28,075 - backend.routers.optimize - INFO - 收到图片文件: b136621c-9010-4a70-8862-1c2351f43790.png, 类型: image/png, 大小: 431870 bytes
+2026-06-02 23:50:28,079 - backend.services.ocr_service - INFO - 开始 OCR 识别，图片大小: 421.7KB
+2026-06-02 23:50:29,644 - httpx - INFO - HTTP Request: POST https://token-plan-cn.xiaomimimo.com/anthropic/chat/completions "HTTP/1.1 404 Not Found"
+2026-06-02 23:50:29,646 - backend.services.ocr_service - ERROR - OCR API 返回非 200 状态码: 404, 响应: <html>
+<head><title>404 Not Found</title></head>
+<body>
+<center><h1>404 Not Found</h1></center>
+<hr><center>openresty</center>
+</body>
+</html>
+
+2026-06-02 23:50:29,648 - backend.routers.optimize - ERROR - OCR 识别失败: OCR API 调用失败: 404
+2026-06-02 23:58:39,900 - backend.main - INFO - 正在启动 AI 简历优化助手...
+2026-06-02 23:58:39,904 - backend.main - INFO - 数据库初始化完成
+2026-06-03 00:01:31,818 - backend.main - INFO - 正在启动 AI 简历优化助手...
+2026-06-03 00:01:31,830 - backend.main - INFO - 数据库初始化完成
+2026-06-03 00:01:41,108 - backend.main - INFO - 正在启动 AI 简历优化助手...
+2026-06-03 00:01:41,119 - backend.main - INFO - 数据库初始化完成
+2026-06-03 00:06:27,200 - backend.main - INFO - 正在启动 AI 简历优化助手...
+2026-06-03 00:06:27,215 - backend.main - INFO - 数据库初始化完成
+2026-06-03 00:06:27,766 - backend.main - INFO - 正在启动 AI 简历优化助手...
+2026-06-03 00:06:27,791 - backend.main - INFO - 数据库初始化完成
+2026-06-03 00:06:37,964 - backend.main - INFO - 正在关闭 AI 简历优化助手...
+2026-06-03 00:06:52,417 - backend.main - INFO - 正在启动 AI 简历优化助手...
+2026-06-03 00:06:52,428 - backend.main - INFO - 数据库初始化完成
+2026-06-03 00:08:03,879 - backend.services.auth_service - INFO - 用户登录成功: admin (ID: 6)
+2026-06-03 00:08:43,157 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/apps/anthropic/chat/completions "HTTP/1.1 404 Not Found"
+2026-06-03 00:08:43,162 - backend.services.llm_service - WARNING - LLM API 返回非 200 状态码: 404, 响应: 
+2026-06-03 00:08:43,166 - backend.routers.optimize - ERROR - AI 预检失败: API 调用失败: 404 - 
+2026-06-03 00:09:30,219 - backend.main - INFO - 正在关闭 AI 简历优化助手...
+2026-06-03 00:41:07,511 - backend.main - INFO - 正在关闭 AI 简历优化助手...
+2026-06-03 00:41:07,554 - backend.main - INFO - 正在关闭 AI 简历优化助手...
+2026-06-03 00:41:15,872 - backend.main - INFO - 正在启动 AI 简历优化助手...
+2026-06-03 00:41:15,887 - backend.main - INFO - 数据库初始化完成
+2026-06-03 00:41:16,214 - backend.main - INFO - GET / -> 200 (0.13s)
+2026-06-03 00:41:17,705 - backend.main - INFO - GET /api/wallet -> 200 (0.29s)
+2026-06-03 00:41:39,920 - backend.services.llm_service - INFO - 发送 LLM API 请求: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions, 模型: qwen3.7-max, 尝试: 1/4
+2026-06-03 00:41:47,187 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-03 00:41:47,196 - backend.services.llm_service - INFO - 收到 LLM API 响应: 状态码=200
+2026-06-03 00:41:47,203 - backend.main - INFO - POST /api/optimize/check -> 200 (10.36s)
+2026-06-03 00:42:58,086 - backend.services.llm_service - INFO - 发送 LLM API 请求: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions, 模型: qwen3.7-max, 尝试: 1/4
+2026-06-03 00:43:20,138 - backend.main - INFO - GET /.well-known/appspecific/com.chrome.devtools.json -> 404 (0.00s)
+2026-06-03 00:43:21,273 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-03 00:43:21,299 - backend.services.llm_service - INFO - 收到 LLM API 响应: 状态码=200
+2026-06-03 00:43:21,317 - backend.main - INFO - POST /api/optimize/check -> 200 (23.27s)
+2026-06-03 00:45:52,072 - backend.routers.optimize - INFO - 收到优化请求: user_id=6, has_text=False, has_file=True, city=西安, strength=3
+2026-06-03 00:45:52,075 - backend.routers.optimize - INFO - 收到图片文件: b136621c-9010-4a70-8862-1c2351f43790.png, 类型: image/png, 大小: 431870 bytes
+2026-06-03 00:45:52,084 - backend.services.ocr_service - INFO - 开始 OCR 识别，图片大小: 421.7KB
+2026-06-03 00:45:54,877 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-06-03 00:45:54,883 - backend.services.ocr_service - ERROR - OCR API 返回非 200 状态码: 400, 响应: {"error":{"message":"<400> InternalError.Algo.InvalidParameter: The provided messages input is invalid. The error info is [Unexpected item type in content.].","type":"invalid_request_error","param":null,"code":"invalid_parameter_error"},"id":"chatcmpl-73cdaa35-cd92-9db1-8fbe-727ce9b7be35","request_id":"73cdaa35-cd92-9db1-8fbe-727ce9b7be35"}
+2026-06-03 00:45:54,924 - backend.routers.optimize - ERROR - OCR 识别失败: OCR API 调用失败: 400
+2026-06-03 00:45:54,942 - backend.main - INFO - POST /api/optimize -> 400 (2.92s)
+2026-06-03 00:45:59,484 - backend.routers.optimize - INFO - 收到优化请求: user_id=6, has_text=False, has_file=True, city=西安, strength=3
+2026-06-03 00:45:59,488 - backend.routers.optimize - INFO - 收到图片文件: b136621c-9010-4a70-8862-1c2351f43790.png, 类型: image/png, 大小: 431870 bytes
+2026-06-03 00:45:59,529 - backend.services.ocr_service - INFO - 开始 OCR 识别，图片大小: 421.7KB
+2026-06-03 00:46:02,850 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-06-03 00:46:02,855 - backend.services.ocr_service - ERROR - OCR API 返回非 200 状态码: 400, 响应: {"error":{"message":"<400> InternalError.Algo.InvalidParameter: The provided messages input is invalid. The error info is [Unexpected item type in content.].","type":"invalid_request_error","param":null,"code":"invalid_parameter_error"},"id":"chatcmpl-99bc558d-fd77-9ee6-b58e-f6e994b013f8","request_id":"99bc558d-fd77-9ee6-b58e-f6e994b013f8"}
+2026-06-03 00:46:02,886 - backend.routers.optimize - ERROR - OCR 识别失败: OCR API 调用失败: 400
+2026-06-03 00:46:02,914 - backend.main - INFO - POST /api/optimize -> 400 (3.50s)
+2026-06-03 01:03:14,326 - backend.main - INFO - 正在关闭 AI 简历优化助手...
+2026-06-03 01:03:18,910 - backend.main - INFO - 正在启动 AI 简历优化助手...
+2026-06-03 01:03:18,938 - backend.main - INFO - 数据库初始化完成
+2026-06-03 01:03:30,682 - backend.main - INFO - 正在关闭 AI 简历优化助手...
+2026-06-03 01:03:35,479 - backend.main - INFO - 正在启动 AI 简历优化助手...
+2026-06-03 01:03:35,503 - backend.main - INFO - 数据库初始化完成
+2026-06-03 01:04:26,081 - backend.main - INFO - GET /api/wallet -> 200 (0.24s)
+2026-06-03 01:04:26,196 - backend.main - INFO - GET /api/wallet/transactions -> 200 (0.09s)
+2026-06-03 01:04:26,526 - backend.main - INFO - GET /api/payment/orders -> 200 (0.42s)
+2026-06-03 01:04:28,212 - backend.main - INFO - GET /api/wallet -> 200 (0.03s)
+2026-06-03 01:04:36,062 - backend.main - INFO - GET /api/wallet -> 200 (0.01s)
+2026-06-03 01:04:36,098 - backend.main - INFO - GET /api/wallet/transactions -> 200 (0.02s)
+2026-06-03 01:04:36,136 - backend.main - INFO - GET /api/payment/orders -> 200 (0.02s)
+2026-06-03 01:04:38,406 - backend.main - INFO - GET /api/wallet -> 200 (0.04s)
+2026-06-03 01:05:43,358 - backend.main - INFO - 正在关闭 AI 简历优化助手...
+2026-06-03 01:05:58,939 - backend.main - INFO - 正在启动 AI 简历优化助手...
+2026-06-03 01:05:59,072 - backend.main - INFO - 数据库初始化完成
+2026-06-03 01:07:16,737 - backend.main - INFO - 正在关闭 AI 简历优化助手...
+2026-06-03 01:07:27,756 - backend.main - INFO - 正在启动 AI 简历优化助手...
+2026-06-03 01:07:27,779 - backend.main - INFO - 数据库初始化完成
+2026-06-03 01:16:47,555 - backend.main - INFO - 正在关闭 AI 简历优化助手...
+2026-06-03 01:17:23,569 - backend.main - INFO - 正在启动 AI 简历优化助手...
+2026-06-03 01:17:23,582 - backend.main - INFO - 数据库初始化完成
+2026-06-03 01:17:23,716 - backend.main - INFO - GET / -> 200 (0.09s)
+2026-06-03 01:17:25,292 - backend.main - INFO - GET /api/wallet -> 200 (0.46s)
+2026-06-03 01:19:03,685 - backend.services.ocr_service - INFO - 开始 OCR 识别，图片大小: 421.7KB
+2026-06-03 01:19:08,678 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-06-03 01:19:08,729 - backend.services.ocr_service - ERROR - OCR API 返回非 200 状态码: 400, 响应: {"error":{"message":"<400> InternalError.Algo.InvalidParameter: The provided messages input is invalid. The error info is [Unexpected item type in content.].","type":"invalid_request_error","param":null,"code":"invalid_parameter_error"},"id":"chatcmpl-1462feea-a03a-95d0-943c-bcf5c8d2b4d8","request_id":"1462feea-a03a-95d0-943c-bcf5c8d2b4d8"}
+2026-06-03 01:19:08,735 - backend.routers.optimize - WARNING - 预检 OCR 失败: OCR API 调用失败: 400
+2026-06-03 01:19:11,677 - backend.services.llm_service - INFO - 发送 LLM API 请求: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions, 模型: qwen3.7-max, 尝试: 1/4
+2026-06-03 01:19:20,723 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-03 01:19:20,726 - backend.services.llm_service - INFO - 收到 LLM API 响应: 状态码=200
+2026-06-03 01:19:20,732 - backend.main - INFO - POST /api/optimize/check -> 200 (17.14s)
+2026-06-03 01:20:39,088 - backend.routers.optimize - INFO - 收到优化请求: user_id=6, has_text=False, has_file=True, city=None, strength=3
+2026-06-03 01:20:39,337 - backend.routers.optimize - INFO - 收到图片文件: b136621c-9010-4a70-8862-1c2351f43790.png, 类型: image/png, 大小: 431870 bytes
+2026-06-03 01:20:39,763 - backend.services.ocr_service - INFO - 开始 OCR 识别，图片大小: 421.7KB
+2026-06-03 01:20:45,928 - backend.main - INFO - GET /.well-known/appspecific/com.chrome.devtools.json -> 404 (0.00s)
+2026-06-03 01:20:46,704 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-06-03 01:20:46,709 - backend.services.ocr_service - ERROR - OCR API 返回非 200 状态码: 400, 响应: {"error":{"message":"<400> InternalError.Algo.InvalidParameter: The provided messages input is invalid. The error info is [Unexpected item type in content.].","type":"invalid_request_error","param":null,"code":"invalid_parameter_error"},"id":"chatcmpl-c671d2b6-51c3-94e9-b193-cad0f2de184c","request_id":"c671d2b6-51c3-94e9-b193-cad0f2de184c"}
+2026-06-03 01:20:46,739 - backend.routers.optimize - ERROR - OCR 识别失败: OCR API 调用失败: 400
+2026-06-03 01:20:46,751 - backend.main - INFO - POST /api/optimize -> 400 (8.09s)
+2026-06-03 01:21:08,234 - backend.services.ocr_service - INFO - 开始 OCR 识别，图片大小: 421.7KB
+2026-06-03 01:21:11,992 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-06-03 01:21:11,997 - backend.services.ocr_service - ERROR - OCR API 返回非 200 状态码: 400, 响应: {"error":{"message":"<400> InternalError.Algo.InvalidParameter: The provided messages input is invalid. The error info is [Unexpected item type in content.].","type":"invalid_request_error","param":null,"code":"invalid_parameter_error"},"id":"chatcmpl-c3d15558-0f63-9613-ba48-b2268b42732f","request_id":"c3d15558-0f63-9613-ba48-b2268b42732f"}
+2026-06-03 01:21:12,003 - backend.routers.optimize - WARNING - 预检 OCR 失败: OCR API 调用失败: 400
+2026-06-03 01:21:12,018 - backend.services.llm_service - INFO - 发送 LLM API 请求: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions, 模型: qwen3.7-max, 尝试: 1/4
+2026-06-03 01:21:40,825 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-03 01:21:40,921 - backend.services.llm_service - INFO - 收到 LLM API 响应: 状态码=200
+2026-06-03 01:21:40,934 - backend.main - INFO - POST /api/optimize/check -> 200 (32.76s)
+2026-06-03 01:21:49,401 - backend.main - INFO - GET /api/resume/list -> 400 (0.03s)
+2026-06-03 01:21:50,886 - backend.main - INFO - GET /api/knowledge/stats -> 200 (0.25s)
+2026-06-03 01:21:50,986 - backend.main - INFO - GET /api/knowledge/list -> 200 (0.05s)
+2026-06-03 01:21:58,723 - backend.main - INFO - GET /api/wallet -> 200 (0.06s)
+2026-06-03 01:21:58,809 - backend.main - INFO - GET /api/wallet/transactions -> 200 (0.05s)
+2026-06-03 01:21:58,903 - backend.main - INFO - GET /api/payment/orders -> 200 (0.07s)
+2026-06-03 01:22:57,414 - backend.main - INFO - GET /api/knowledge/list -> 200 (0.10s)
+2026-06-03 01:22:57,442 - backend.main - INFO - GET /api/knowledge/stats -> 200 (0.13s)
+2026-06-03 01:22:59,063 - backend.main - INFO - GET /api/wallet -> 200 (0.03s)
+2026-06-03 01:23:41,059 - backend.main - INFO - POST /api/optimize/check -> 400 (0.03s)
+2026-06-03 01:24:16,502 - backend.main - INFO - POST /api/optimize/check -> 400 (0.05s)
+2026-06-03 01:24:20,523 - backend.services.ocr_service - INFO - 开始 OCR 识别，图片大小: 421.7KB
+2026-06-03 01:24:25,004 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-06-03 01:24:25,009 - backend.services.ocr_service - ERROR - OCR API 返回非 200 状态码: 400, 响应: {"error":{"message":"<400> InternalError.Algo.InvalidParameter: The provided messages input is invalid. The error info is [Unexpected item type in content.].","type":"invalid_request_error","param":null,"code":"invalid_parameter_error"},"id":"chatcmpl-b0425d3a-65e3-94c6-80b1-6c4aacb4fc41","request_id":"b0425d3a-65e3-94c6-80b1-6c4aacb4fc41"}
+2026-06-03 01:24:25,020 - backend.routers.optimize - WARNING - 预检 OCR 失败: OCR API 调用失败: 400
+2026-06-03 01:24:25,023 - backend.services.llm_service - INFO - 发送 LLM API 请求: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions, 模型: qwen3.7-max, 尝试: 1/4
+2026-06-03 01:24:48,056 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-03 01:24:48,062 - backend.services.llm_service - INFO - 收到 LLM API 响应: 状态码=200
+2026-06-03 01:24:48,072 - backend.main - INFO - POST /api/optimize/check -> 200 (27.63s)
+2026-06-03 01:25:20,690 - backend.main - INFO - POST /api/optimize/check -> 400 (0.05s)
+2026-06-03 01:36:44,866 - backend.main - INFO - 正在关闭 AI 简历优化助手...
+2026-06-03 01:37:10,761 - backend.main - INFO - 正在启动 AI 简历优化助手...
+2026-06-03 01:37:10,792 - backend.main - INFO - 数据库初始化完成
+2026-06-03 01:37:10,917 - backend.main - INFO - 正在关闭 AI 简历优化助手...
+2026-06-03 01:37:37,298 - backend.main - INFO - 正在启动 AI 简历优化助手...
+2026-06-03 01:37:37,337 - backend.main - INFO - 数据库初始化完成
+2026-06-03 01:38:32,160 - backend.main - INFO - 正在关闭 AI 简历优化助手...
+2026-06-03 01:38:53,722 - backend.main - INFO - 正在启动 AI 简历优化助手...
+2026-06-03 01:38:53,735 - backend.main - INFO - 数据库初始化完成
+2026-06-03 01:38:53,939 - backend.main - INFO - GET / -> 200 (0.09s)
+2026-06-03 01:38:55,760 - backend.main - INFO - GET /api/wallet -> 200 (0.12s)
+2026-06-03 01:39:33,565 - backend.services.ocr_service - INFO - 开始 OCR 识别，图片大小: 421.7KB
+2026-06-03 01:39:40,092 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-06-03 01:39:40,100 - backend.services.ocr_service - ERROR - OCR API 返回非 200 状态码: 400, 响应: {"error":{"message":"<400> InternalError.Algo.InvalidParameter: The provided messages input is invalid. The error info is [Unexpected item type in content.].","type":"invalid_request_error","param":null,"code":"invalid_parameter_error"},"id":"chatcmpl-0ed272cc-f901-9f57-9200-cfcc32e3bec5","request_id":"0ed272cc-f901-9f57-9200-cfcc32e3bec5"}
+2026-06-03 01:39:40,110 - backend.routers.optimize - WARNING - 预检 OCR 失败: OCR API 调用失败: 400
+2026-06-03 01:39:45,742 - backend.services.llm_service - INFO - 发送 LLM API 请求: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions, 模型: qwen3.7-max, 尝试: 1/4
+2026-06-03 01:40:15,095 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-03 01:40:15,100 - backend.services.llm_service - INFO - 收到 LLM API 响应: 状态码=200
+2026-06-03 01:40:15,114 - backend.main - INFO - POST /api/optimize/check -> 200 (41.65s)
+2026-06-03 01:41:01,773 - backend.services.llm_service - INFO - 发送 LLM API 请求: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions, 模型: qwen3.7-max, 尝试: 1/4
+2026-06-03 01:41:19,309 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-03 01:41:19,319 - backend.services.llm_service - INFO - 收到 LLM API 响应: 状态码=200
+2026-06-03 01:41:19,323 - backend.main - INFO - POST /api/optimize/check -> 200 (17.58s)
+2026-06-03 01:43:03,956 - backend.routers.optimize - INFO - 收到优化请求: user_id=6, has_text=False, has_file=True, city=西安, strength=3
+2026-06-03 01:43:03,958 - backend.routers.optimize - INFO - 收到图片文件: b136621c-9010-4a70-8862-1c2351f43790.png, 类型: image/png, 大小: 431870 bytes
+2026-06-03 01:43:03,969 - backend.services.ocr_service - INFO - 开始 OCR 识别，图片大小: 421.7KB
+2026-06-03 01:43:09,051 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-06-03 01:43:09,071 - backend.services.ocr_service - ERROR - OCR API 返回非 200 状态码: 400, 响应: {"error":{"message":"<400> InternalError.Algo.InvalidParameter: The provided messages input is invalid. The error info is [Unexpected item type in content.].","type":"invalid_request_error","param":null,"code":"invalid_parameter_error"},"id":"chatcmpl-6816ffb6-756b-9997-b7c6-8f585a05f56e","request_id":"6816ffb6-756b-9997-b7c6-8f585a05f56e"}
+2026-06-03 01:43:09,096 - backend.routers.optimize - ERROR - OCR 识别失败: OCR API 调用失败: 400
+2026-06-03 01:43:09,117 - backend.main - INFO - POST /api/optimize -> 400 (5.21s)
+2026-06-03 01:43:22,011 - backend.main - INFO - GET /.well-known/appspecific/com.chrome.devtools.json -> 404 (0.00s)
+2026-06-03 01:46:34,467 - backend.services.llm_service - INFO - 发送 LLM API 请求: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions, 模型: qwen3.7-max, 尝试: 1/4
+2026-06-03 01:46:52,225 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-03 01:46:52,229 - backend.services.llm_service - INFO - 收到 LLM API 响应: 状态码=200
+2026-06-03 01:46:52,232 - backend.main - INFO - POST /api/optimize/check -> 200 (17.78s)
+2026-06-03 01:52:28,610 - backend.main - INFO - 正在关闭 AI 简历优化助手...
+2026-06-03 01:52:45,792 - backend.main - INFO - 正在启动 AI 简历优化助手...
+2026-06-03 01:52:45,797 - backend.main - INFO - 数据库初始化完成
+2026-06-03 01:52:46,321 - backend.main - INFO - GET / -> 200 (0.10s)
+2026-06-03 01:52:47,617 - backend.main - INFO - GET /api/wallet -> 200 (0.13s)
+2026-06-03 01:53:00,640 - backend.services.ocr_service - INFO - 开始 OCR 识别，图片大小: 421.7KB
+2026-06-03 01:53:04,108 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-06-03 01:53:04,114 - backend.services.ocr_service - ERROR - OCR API 返回非 200 状态码: 400, 响应: {"error":{"message":"<400> InternalError.Algo.InvalidParameter: The provided messages input is invalid. The error info is [Unexpected item type in content.].","type":"invalid_request_error","param":null,"code":"invalid_parameter_error"},"id":"chatcmpl-d2a577a1-7d85-9142-af00-f56e5f035bba","request_id":"d2a577a1-7d85-9142-af00-f56e5f035bba"}
+2026-06-03 01:53:04,122 - backend.routers.optimize - WARNING - 预检 OCR 失败: OCR API 调用失败: 400
+2026-06-03 01:53:06,158 - backend.services.llm_service - INFO - 发送 LLM API 请求: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions, 模型: qwen3.7-max, 尝试: 1/4
+2026-06-03 01:53:28,629 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-03 01:53:28,637 - backend.services.llm_service - INFO - 收到 LLM API 响应: 状态码=200
+2026-06-03 01:53:28,645 - backend.main - INFO - POST /api/optimize/check -> 200 (28.08s)
+2026-06-03 01:54:07,494 - backend.main - INFO - GET /.well-known/appspecific/com.chrome.devtools.json -> 404 (0.00s)
+2026-06-03 01:58:19,360 - backend.main - INFO - 正在关闭 AI 简历优化助手...
+2026-06-03 01:58:26,099 - backend.main - INFO - 正在启动 AI 简历优化助手...
+2026-06-03 01:58:26,113 - backend.main - INFO - 数据库初始化完成
+2026-06-03 02:00:34,348 - backend.main - INFO - 正在关闭 AI 简历优化助手...
+2026-06-03 02:00:49,240 - backend.main - INFO - 正在启动 AI 简历优化助手...
+2026-06-03 02:00:49,252 - backend.main - INFO - 数据库初始化完成
+2026-06-03 02:00:50,678 - backend.main - INFO - GET / -> 200 (0.12s)
+2026-06-03 02:00:51,929 - backend.main - INFO - GET /api/wallet -> 200 (0.16s)
+2026-06-03 02:01:05,259 - backend.services.ocr_service - INFO - 开始 OCR 识别，图片大小: 421.7KB
+2026-06-03 02:01:09,118 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-06-03 02:01:09,123 - backend.services.ocr_service - ERROR - OCR API 返回非 200 状态码: 400, 响应: {"error":{"message":"<400> InternalError.Algo.InvalidParameter: The provided messages input is invalid. The error info is [Unexpected item type in content.].","type":"invalid_request_error","param":null,"code":"invalid_parameter_error"},"id":"chatcmpl-e1abc426-1057-90ad-a245-9b9eac9f512d","request_id":"e1abc426-1057-90ad-a245-9b9eac9f512d"}
+2026-06-03 02:01:09,132 - backend.routers.optimize - WARNING - 预检 OCR 失败: OCR API 调用失败: 400
+2026-06-03 02:01:12,147 - backend.services.llm_service - INFO - 发送 LLM API 请求: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions, 模型: qwen3.7-max, 尝试: 1/4
+2026-06-03 02:01:21,948 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-03 02:01:21,955 - backend.services.llm_service - INFO - 收到 LLM API 响应: 状态码=200
+2026-06-03 02:01:21,982 - backend.main - INFO - POST /api/optimize/check -> 200 (16.80s)
+2026-06-03 02:05:41,636 - backend.main - INFO - 正在关闭 AI 简历优化助手...
+2026-06-03 02:06:08,115 - backend.main - INFO - 正在启动 AI 简历优化助手...
+2026-06-03 02:06:08,174 - backend.main - INFO - 数据库初始化完成
+2026-06-03 02:06:08,327 - backend.main - INFO - 正在关闭 AI 简历优化助手...
+2026-06-03 02:06:34,546 - backend.main - INFO - 正在启动 AI 简历优化助手...
+2026-06-03 02:06:34,581 - backend.main - INFO - 数据库初始化完成
+2026-06-03 02:21:44,166 - backend.main - INFO - 正在关闭 AI 简历优化助手...
+2026-06-03 02:22:02,361 - backend.main - INFO - 正在启动 AI 简历优化助手...
+2026-06-03 02:22:02,365 - backend.main - INFO - 数据库初始化完成
+2026-06-03 02:22:02,671 - backend.main - INFO - GET / -> 200 (0.09s)
+2026-06-03 02:22:03,811 - backend.main - INFO - GET /api/wallet -> 200 (0.11s)
+2026-06-03 02:22:22,304 - backend.services.ocr_service - INFO - 开始 OCR 识别，图片大小: 421.7KB
+2026-06-03 02:22:42,765 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-03 02:22:42,772 - backend.services.ocr_service - INFO - OCR 识别完成，识别文字长度: 1168 字符
+2026-06-03 02:22:42,774 - backend.routers.optimize - INFO - 预检 OCR 识别完成，提取 1168 字符
+2026-06-03 02:22:44,977 - backend.services.llm_service - INFO - 发送 LLM API 请求: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions, 模型: qwen3.7-max, 尝试: 1/4
+2026-06-03 02:23:33,996 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-03 02:23:34,000 - backend.services.llm_service - INFO - 收到 LLM API 响应: 状态码=200
+2026-06-03 02:23:34,026 - backend.main - INFO - POST /api/optimize/check -> 200 (71.80s)
+2026-06-03 02:24:47,379 - backend.routers.optimize - INFO - 收到优化请求: user_id=6, has_text=False, has_file=True, city=None, strength=3
+2026-06-03 02:24:47,381 - backend.routers.optimize - INFO - 收到图片文件: b136621c-9010-4a70-8862-1c2351f43790.png, 类型: image/png, 大小: 431870 bytes
+2026-06-03 02:24:47,409 - backend.services.ocr_service - INFO - 开始 OCR 识别，图片大小: 421.7KB
+2026-06-03 02:25:08,875 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-03 02:25:08,878 - backend.services.ocr_service - INFO - OCR 识别完成，识别文字长度: 1166 字符
+2026-06-03 02:25:08,889 - backend.routers.optimize - INFO - OCR 识别成功，识别文字长度: 1166 字符
+2026-06-03 02:25:08,892 - backend.services.optimize_service - INFO - 开始优化流程: user_id=6, title=admin_20260603022508
+2026-06-03 02:25:08,948 - backend.services.payment_service - INFO - 消费点数: 用户=6, 数量=1, 描述=简历优化: admin_20260603022508
+2026-06-03 02:25:08,980 - backend.services.optimize_service - INFO - 正在调用 LLM API 优化简历...
+2026-06-03 02:25:08,981 - backend.services.llm_service - INFO - 调用 LLM 优化简历，模型: qwen3.7-max, 超时: 3000.0s
+2026-06-03 02:25:08,983 - backend.services.llm_service - INFO - 发送 LLM API 请求: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions, 模型: qwen3.7-max, 尝试: 1/4
+2026-06-03 02:25:27,724 - backend.main - INFO - GET /.well-known/appspecific/com.chrome.devtools.json -> 404 (0.00s)
+2026-06-03 02:26:15,272 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-03 02:26:15,278 - backend.services.llm_service - INFO - 收到 LLM API 响应: 状态码=200
+2026-06-03 02:26:15,286 - backend.services.llm_service - INFO - LLM 响应长度: 4786 字符
+2026-06-03 02:26:15,299 - backend.services.optimize_service - INFO - LLM API 调用完成，优化分数: 82.0
+2026-06-03 02:26:15,316 - backend.services.llm_service - INFO - 发送 LLM API 请求: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions, 模型: qwen3.7-max, 尝试: 1/4
+2026-06-03 02:26:36,434 - backend.main - INFO - GET /.well-known/appspecific/com.chrome.devtools.json -> 404 (0.00s)
+2026-06-03 02:26:44,986 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-03 02:26:44,988 - backend.services.llm_service - INFO - 收到 LLM API 响应: 状态码=200
+2026-06-03 02:26:44,997 - backend.services.optimize_service - INFO - 从简历 1 提取了 6 条知识点
+2026-06-03 02:26:45,041 - backend.services.optimize_service - INFO - 简历优化完成: ID=1, 分数=82.0, 知识点提取=6
+2026-06-03 02:26:45,043 - backend.main - INFO - POST /api/optimize -> 200 (117.71s)
+2026-06-03 02:26:56,115 - backend.main - INFO - GET / -> 200 (0.01s)
+2026-06-03 02:26:57,271 - backend.main - INFO - GET /api/wallet -> 200 (0.04s)
+2026-06-03 02:27:00,896 - backend.main - INFO - GET /api/resume/list -> 400 (0.03s)
+2026-06-03 02:27:03,256 - backend.main - INFO - GET /api/knowledge/list -> 200 (0.30s)
+2026-06-03 02:27:03,271 - backend.main - INFO - GET /api/knowledge/stats -> 200 (0.32s)
+2026-06-03 02:27:04,495 - backend.main - INFO - GET /api/wallet -> 200 (0.03s)
+2026-06-03 02:27:13,012 - backend.routers.optimize - INFO - 收到优化请求: user_id=6, has_text=False, has_file=True, city=None, strength=3
+2026-06-03 02:27:13,017 - backend.routers.optimize - INFO - 收到图片文件: b136621c-9010-4a70-8862-1c2351f43790.png, 类型: image/png, 大小: 431870 bytes
+2026-06-03 02:27:13,055 - backend.services.ocr_service - INFO - 开始 OCR 识别，图片大小: 421.7KB
+2026-06-03 02:27:33,810 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-03 02:27:33,853 - backend.services.ocr_service - INFO - OCR 识别完成，识别文字长度: 1166 字符
+2026-06-03 02:27:33,865 - backend.routers.optimize - INFO - OCR 识别成功，识别文字长度: 1166 字符
+2026-06-03 02:27:33,871 - backend.services.optimize_service - INFO - 开始优化流程: user_id=6, title=admin_20260603022733
+2026-06-03 02:27:33,973 - backend.services.payment_service - INFO - 消费点数: 用户=6, 数量=1, 描述=简历优化: admin_20260603022733
+2026-06-03 02:27:34,046 - backend.services.optimize_service - INFO - 正在调用 LLM API 优化简历...
+2026-06-03 02:27:34,063 - backend.services.llm_service - INFO - 调用 LLM 优化简历，模型: qwen3.7-max, 超时: 3000.0s
+2026-06-03 02:27:34,078 - backend.services.llm_service - INFO - 发送 LLM API 请求: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions, 模型: qwen3.7-max, 尝试: 1/4
+2026-06-03 02:27:37,708 - backend.main - INFO - GET /.well-known/appspecific/com.chrome.devtools.json -> 404 (0.00s)
+2026-06-03 02:29:19,395 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-03 02:29:19,407 - backend.services.llm_service - INFO - 收到 LLM API 响应: 状态码=200
+2026-06-03 02:29:19,414 - backend.services.llm_service - INFO - LLM 响应长度: 5104 字符
+2026-06-03 02:29:19,421 - backend.services.optimize_service - INFO - LLM API 调用完成，优化分数: 88.0
+2026-06-03 02:29:19,436 - backend.services.llm_service - INFO - 发送 LLM API 请求: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions, 模型: qwen3.7-max, 尝试: 1/4
+2026-06-03 02:29:56,754 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-03 02:29:57,856 - backend.services.llm_service - INFO - 收到 LLM API 响应: 状态码=200
+2026-06-03 02:29:57,912 - backend.services.optimize_service - INFO - 从简历 2 提取了 5 条知识点
+2026-06-03 02:29:58,414 - backend.services.optimize_service - INFO - 简历优化完成: ID=2, 分数=88.0, 知识点提取=5
+2026-06-03 02:29:58,441 - backend.main - INFO - POST /api/optimize -> 200 (165.52s)
+2026-06-03 02:33:44,773 - backend.main - INFO - 正在关闭 AI 简历优化助手...
+2026-06-03 02:33:48,181 - backend.main - INFO - 正在启动 AI 简历优化助手...
+2026-06-03 02:33:48,198 - backend.main - INFO - 数据库初始化完成
+2026-06-03 02:33:56,185 - backend.main - INFO - 正在关闭 AI 简历优化助手...
+2026-06-03 02:33:58,925 - backend.main - INFO - 正在启动 AI 简历优化助手...
+2026-06-03 02:33:58,939 - backend.main - INFO - 数据库初始化完成
+2026-06-03 02:35:41,447 - backend.main - INFO - 正在关闭 AI 简历优化助手...
+2026-06-03 02:35:54,941 - backend.main - INFO - 正在启动 AI 简历优化助手...
+2026-06-03 02:35:54,950 - backend.main - INFO - 数据库初始化完成
+2026-06-03 02:35:55,238 - backend.main - INFO - GET / -> 200 (0.09s)
+2026-06-03 02:35:56,759 - backend.main - INFO - GET /api/wallet -> 200 (0.46s)
+2026-06-03 02:36:16,676 - backend.routers.optimize - INFO - 收到优化请求: user_id=6, has_text=False, has_file=True, city=西安, strength=3
+2026-06-03 02:36:16,686 - backend.routers.optimize - INFO - 收到图片文件: b136621c-9010-4a70-8862-1c2351f43790.png, 类型: image/png, 大小: 431870 bytes
+2026-06-03 02:36:16,705 - backend.services.ocr_service - INFO - 开始 OCR 识别，图片大小: 421.7KB
+2026-06-03 02:36:32,215 - backend.routers.optimize - INFO - 收到优化请求: user_id=6, has_text=False, has_file=True, city=西安, strength=3
+2026-06-03 02:36:32,215 - backend.routers.optimize - INFO - 收到图片文件: b136621c-9010-4a70-8862-1c2351f43790.png, 类型: image/png, 大小: 431870 bytes
+2026-06-03 02:36:32,229 - backend.services.ocr_service - INFO - 开始 OCR 识别，图片大小: 421.7KB
+2026-06-03 02:36:40,123 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-03 02:36:40,139 - backend.services.ocr_service - INFO - OCR 识别完成，识别文字长度: 1156 字符
+2026-06-03 02:36:40,147 - backend.routers.optimize - INFO - OCR 识别成功，识别文字长度: 1156 字符
+2026-06-03 02:36:40,152 - backend.services.optimize_service - INFO - 开始优化流程: user_id=6, title=admin_20260603023640
+2026-06-03 02:36:40,318 - backend.services.payment_service - INFO - 消费点数: 用户=6, 数量=1, 描述=简历优化: admin_20260603023640
+2026-06-03 02:36:40,398 - backend.services.optimize_service - INFO - 正在调用 LLM API 优化简历...
+2026-06-03 02:36:40,400 - backend.services.llm_service - INFO - 调用 LLM 优化简历，模型: qwen3.7-max, 超时: 3000.0s
+2026-06-03 02:36:54,947 - backend.services.llm_service - INFO - 发送 LLM API 请求: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions, 模型: qwen3.7-max, 尝试: 1/4
+2026-06-03 02:36:54,964 - backend.main - INFO - GET /.well-known/appspecific/com.chrome.devtools.json -> 404 (0.00s)
+2026-06-03 02:36:59,746 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-03 02:36:59,751 - backend.services.ocr_service - INFO - OCR 识别完成，识别文字长度: 1148 字符
+2026-06-03 02:36:59,755 - backend.routers.optimize - INFO - OCR 识别成功，识别文字长度: 1148 字符
+2026-06-03 02:36:59,757 - backend.services.optimize_service - INFO - 开始优化流程: user_id=6, title=admin_20260603023659
+2026-06-03 02:37:05,504 - backend.services.optimize_service - ERROR - 优化过程异常，回滚事务: (sqlite3.OperationalError) database is locked
+[SQL: INSERT INTO point_transactions (user_id, amount, balance_after, type, description, reference_id) VALUES (?, ?, ?, ?, ?, ?) RETURNING id, created_at]
+[parameters: (6, -1, 10, 'consume', '简历优化: admin_20260603023659', None)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-06-03 02:37:05,509 - backend.main - INFO - POST /api/optimize -> 500 (33.38s)
+2026-06-03 02:38:51,797 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-03 02:38:51,837 - backend.services.llm_service - INFO - 收到 LLM API 响应: 状态码=200
+2026-06-03 02:38:51,838 - backend.services.llm_service - INFO - LLM 响应长度: 3603 字符
+2026-06-03 02:38:51,842 - backend.services.optimize_service - INFO - LLM API 调用完成，优化分数: 88.0
+2026-06-03 02:38:51,874 - backend.services.llm_service - INFO - 发送 LLM API 请求: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions, 模型: qwen3.7-max, 尝试: 1/4
+2026-06-03 02:39:32,432 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-03 02:39:32,434 - backend.services.llm_service - INFO - 收到 LLM API 响应: 状态码=200
+2026-06-03 02:39:32,442 - backend.services.optimize_service - INFO - 从简历 3 提取了 5 条知识点
+2026-06-03 02:39:32,503 - backend.services.optimize_service - INFO - 简历优化完成: ID=3, 分数=88.0, 知识点提取=5
+2026-06-03 02:39:32,505 - backend.main - INFO - POST /api/optimize -> 200 (195.99s)
+2026-06-03 02:39:32,620 - backend.main - INFO - 正在关闭 AI 简历优化助手...
+2026-06-03 02:39:36,640 - backend.main - INFO - 正在启动 AI 简历优化助手...
+2026-06-03 02:39:36,657 - backend.main - INFO - 数据库初始化完成
+2026-06-03 02:40:56,553 - backend.main - INFO - 正在启动 AI 简历优化助手...
+2026-06-03 02:40:56,559 - backend.main - INFO - 数据库初始化完成
+2026-06-03 02:40:57,267 - backend.main - INFO - GET /docs -> 200 (0.00s)
+2026-06-03 02:42:09,586 - backend.main - INFO - 正在关闭 AI 简历优化助手...
+2026-06-03 02:47:23,195 - backend.main - INFO - GET / -> 200 (0.15s)
+2026-06-03 02:47:24,982 - backend.main - INFO - GET /api/wallet -> 200 (0.47s)
+2026-06-03 02:47:27,493 - backend.main - INFO - 正在启动 AI 简历优化助手...
+2026-06-03 02:47:27,518 - backend.main - INFO - 数据库初始化完成
+2026-06-03 02:47:43,463 - backend.routers.optimize - INFO - 收到优化请求: user_id=6, has_text=False, has_file=True, city=西安, strength=3
+2026-06-03 02:47:43,464 - backend.routers.optimize - INFO - 收到图片文件: b136621c-9010-4a70-8862-1c2351f43790.png, 类型: image/png, 大小: 431870 bytes
+2026-06-03 02:47:43,468 - backend.services.ocr_service - INFO - 开始 OCR 识别，图片大小: 421.7KB
+2026-06-03 02:48:04,125 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-03 02:48:04,125 - backend.services.ocr_service - INFO - OCR 识别完成，识别文字长度: 1168 字符
+2026-06-03 02:48:04,126 - backend.routers.optimize - INFO - OCR 识别成功，识别文字长度: 1168 字符
+2026-06-03 02:48:04,126 - backend.services.optimize_service - INFO - 开始优化流程: user_id=6, title=admin_20260603024804
+2026-06-03 02:48:04,159 - backend.services.payment_service - INFO - 消费点数: 用户=6, 数量=1, 描述=简历优化: admin_20260603024804
+2026-06-03 02:48:04,179 - backend.services.optimize_service - INFO - 正在调用 LLM API 优化简历...
+2026-06-03 02:48:04,179 - backend.services.llm_service - INFO - 调用 LLM 优化简历，模型: qwen3.7-max, 超时: 3000.0s
+2026-06-03 02:48:05,666 - backend.services.llm_service - INFO - 发送 LLM API 请求: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions, 模型: qwen3.7-max, 尝试: 1/4
+2026-06-03 02:49:30,811 - backend.main - INFO - GET /.well-known/appspecific/com.chrome.devtools.json -> 404 (0.00s)
+2026-06-03 02:50:01,667 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-03 02:50:01,769 - backend.services.llm_service - INFO - 收到 LLM API 响应: 状态码=200
+2026-06-03 02:50:01,771 - backend.services.llm_service - INFO - LLM 响应长度: 3768 字符
+2026-06-03 02:50:01,771 - backend.services.optimize_service - INFO - LLM API 调用完成，优化分数: 88.0
+2026-06-03 02:50:01,797 - backend.services.llm_service - INFO - 发送 LLM API 请求: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions, 模型: qwen3.7-max, 尝试: 1/4
+2026-06-03 02:50:11,605 - backend.main - INFO - GET /docs -> 200 (0.00s)
+2026-06-03 02:50:12,686 - backend.main - INFO - GET /openapi.json -> 200 (0.65s)
+2026-06-03 02:50:42,533 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-03 02:50:42,533 - backend.services.llm_service - INFO - 收到 LLM API 响应: 状态码=200
+2026-06-03 02:50:42,538 - backend.services.optimize_service - INFO - 从简历 4 提取了 5 条知识点
+2026-06-03 02:50:42,569 - backend.services.optimize_service - INFO - 简历优化完成: ID=4, 分数=88.0, 知识点提取=5
+2026-06-03 02:50:42,571 - backend.main - INFO - POST /api/optimize -> 200 (179.18s)
+2026-06-03 02:50:44,056 - backend.main - INFO - GET /api/resume/4 -> 200 (0.04s)
+2026-06-03 02:51:34,645 - backend.main - INFO - GET /api/resume/4/export/docx -> 200 (0.08s)
+2026-06-03 02:52:39,194 - backend.main - INFO - GET / -> 200 (0.00s)
+2026-06-03 02:52:40,448 - backend.main - INFO - GET /api/stats/dashboard -> 200 (0.05s)
+2026-06-03 02:52:48,474 - backend.main - INFO - GET /api/knowledge/list -> 200 (0.04s)
+2026-06-03 02:52:48,553 - backend.main - INFO - GET /api/knowledge/stats -> 200 (0.11s)
+2026-06-03 02:52:50,248 - backend.main - INFO - GET /api/resume/list -> 200 (0.06s)
+2026-06-03 02:52:54,067 - backend.main - INFO - GET /api/knowledge/list -> 200 (0.04s)
+2026-06-03 02:52:54,101 - backend.main - INFO - GET /api/knowledge/stats -> 200 (0.03s)
+2026-06-03 02:52:58,703 - backend.main - INFO - GET /api/knowledge/44 -> 200 (0.02s)
+2026-06-03 02:53:29,330 - backend.routers.resume - INFO - 用户 6 对简历 4 提交反馈: rating=4
+2026-06-03 02:53:29,359 - backend.main - INFO - POST /api/resume/4/feedback -> 201 (0.34s)
+2026-06-03 02:53:44,433 - backend.main - INFO - GET /api/auth/me -> 200 (0.08s)
+2026-06-03 02:53:44,561 - backend.main - INFO - GET /api/wallet -> 200 (0.10s)
+2026-06-03 02:53:51,529 - backend.main - INFO - GET /api/resume/list -> 200 (0.06s)
+2026-06-03 02:53:52,620 - backend.main - INFO - GET /api/wallet -> 200 (0.06s)
+2026-06-03 02:53:55,583 - backend.main - INFO - GET /api/resume/list -> 200 (0.20s)
+2026-06-03 02:53:56,373 - backend.main - INFO - GET /api/resume/4 -> 200 (0.08s)
+2026-06-03 02:54:00,731 - backend.main - INFO - GET /api/knowledge/list -> 200 (0.25s)
+2026-06-03 02:54:00,816 - backend.main - INFO - GET /api/knowledge/stats -> 200 (0.07s)
+2026-06-03 02:54:01,803 - backend.main - INFO - GET /api/stats/dashboard -> 200 (0.04s)
+2026-06-03 02:54:06,012 - backend.main - INFO - GET /api/auth/me -> 200 (0.05s)
+2026-06-03 02:54:06,183 - backend.main - INFO - GET /api/wallet -> 200 (0.10s)
+2026-06-03 02:54:11,929 - backend.main - INFO - GET /api/resume/list -> 200 (0.06s)
+2026-06-03 02:54:31,722 - backend.main - INFO - GET /api/knowledge/list -> 200 (0.09s)
+2026-06-03 02:54:31,723 - backend.main - INFO - GET /api/knowledge/stats -> 200 (0.08s)
+2026-06-03 02:54:32,271 - backend.main - INFO - GET /api/stats/dashboard -> 200 (0.04s)
+2026-06-03 02:54:45,969 - backend.main - INFO - GET /api/auth/me -> 200 (0.03s)
+2026-06-03 02:54:46,146 - backend.main - INFO - GET /api/wallet -> 200 (0.12s)
+2026-06-03 02:55:51,168 - backend.main - INFO - 正在关闭 AI 简历优化助手...
+2026-06-03 02:55:55,308 - backend.main - INFO - 正在启动 AI 简历优化助手...
+2026-06-03 02:55:55,343 - backend.main - INFO - 数据库初始化完成
+2026-06-03 02:56:01,344 - backend.main - INFO - 正在关闭 AI 简历优化助手...
+2026-06-03 02:56:04,779 - backend.main - INFO - 正在启动 AI 简历优化助手...
+2026-06-03 02:56:04,803 - backend.main - INFO - 数据库初始化完成
+2026-06-03 02:56:11,483 - backend.main - INFO - 正在关闭 AI 简历优化助手...
+2026-06-03 02:56:15,068 - backend.main - INFO - 正在启动 AI 简历优化助手...
+2026-06-03 02:56:15,092 - backend.main - INFO - 数据库初始化完成
+2026-06-03 02:57:28,311 - backend.main - INFO - 正在关闭 AI 简历优化助手...
+2026-06-03 08:21:02,640 - backend.main - INFO - 正在启动 AI 简历优化助手...
+2026-06-03 08:21:02,658 - backend.main - INFO - 数据库初始化完成
+2026-06-03 08:21:12,484 - backend.main - INFO - GET / -> 200 (0.14s)
+2026-06-03 08:21:17,210 - backend.main - INFO - GET /favicon.ico -> 404 (0.00s)
+2026-06-03 08:21:17,494 - backend.main - INFO - GET /api/wallet -> 200 (3.54s)
+2026-06-03 08:21:17,504 - backend.main - INFO - GET /favicon.ico -> 404 (0.01s)
+2026-06-03 08:21:17,581 - backend.main - INFO - GET /api/wallet -> 200 (0.04s)
+2026-06-03 08:21:17,787 - backend.main - INFO - GET /api/payment/orders -> 200 (0.16s)
+2026-06-03 08:21:17,793 - backend.main - INFO - GET /api/wallet/transactions -> 200 (0.16s)
+2026-06-03 08:21:18,588 - backend.services.payment_service - INFO - 创建充值订单: ORD20260603082118D7CB7AEE, 用户=6, 套餐=small
+2026-06-03 08:21:18,602 - backend.main - INFO - POST /api/payment/create -> 201 (0.10s)
+2026-06-03 08:21:20,199 - backend.services.payment_service - INFO - 订单支付成功: ORD20260603082118D7CB7AEE, 充值 10 点
+2026-06-03 08:21:20,201 - backend.main - INFO - POST /api/payment/ORD20260603082118D7CB7AEE/confirm -> 200 (0.29s)
+2026-06-03 08:21:20,318 - backend.main - INFO - GET /api/wallet -> 200 (0.05s)
+2026-06-03 08:21:20,573 - backend.main - INFO - GET /api/wallet/transactions -> 200 (0.22s)
+2026-06-03 08:21:20,594 - backend.main - INFO - GET /api/payment/orders -> 200 (0.23s)
+2026-06-03 08:21:20,697 - backend.services.payment_service - INFO - 创建充值订单: ORD202606030821208EAA9B3F, 用户=6, 套餐=small
+2026-06-03 08:21:20,698 - backend.main - INFO - POST /api/payment/create -> 201 (0.08s)
+2026-06-03 08:21:22,623 - backend.services.payment_service - INFO - 订单支付成功: ORD202606030821208EAA9B3F, 充值 10 点
+2026-06-03 08:21:22,673 - backend.main - INFO - POST /api/payment/ORD202606030821208EAA9B3F/confirm -> 200 (0.45s)
+2026-06-03 08:21:22,835 - backend.main - INFO - GET /api/wallet -> 200 (0.11s)
+2026-06-03 08:21:23,145 - backend.services.payment_service - INFO - 创建充值订单: ORD20260603082123BCEBB6C6, 用户=6, 套餐=large
+2026-06-03 08:21:23,198 - backend.main - INFO - POST /api/payment/create -> 201 (0.31s)
+2026-06-03 08:21:23,466 - backend.main - INFO - GET /api/wallet/transactions -> 200 (0.20s)
+2026-06-03 08:21:23,485 - backend.main - INFO - GET /api/payment/orders -> 200 (0.21s)
+2026-06-03 08:21:24,732 - backend.services.payment_service - INFO - 订单支付成功: ORD20260603082123BCEBB6C6, 充值 100 点
+2026-06-03 08:21:24,735 - backend.main - INFO - POST /api/payment/ORD20260603082123BCEBB6C6/confirm -> 200 (0.26s)
+2026-06-03 08:21:24,817 - backend.main - INFO - GET /api/wallet -> 200 (0.05s)
+2026-06-03 08:21:24,997 - backend.main - INFO - GET /api/wallet/transactions -> 200 (0.15s)
+2026-06-03 08:21:25,002 - backend.main - INFO - GET /api/payment/orders -> 200 (0.15s)
+2026-06-03 08:21:25,822 - backend.main - INFO - GET /api/wallet -> 200 (0.25s)
+2026-06-03 08:22:04,478 - backend.services.ocr_service - INFO - 开始 OCR 识别，图片大小: 421.7KB
+2026-06-03 08:22:31,479 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-03 08:22:31,517 - backend.services.ocr_service - INFO - OCR 识别完成，识别文字长度: 1168 字符
+2026-06-03 08:22:31,534 - backend.routers.optimize - INFO - 预检 OCR 识别完成，提取 1168 字符
+2026-06-03 08:22:34,873 - backend.services.llm_service - INFO - 发送 LLM API 请求: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions, 模型: qwen3.7-max, 尝试: 1/4
+2026-06-03 08:23:00,429 - backend.main - INFO - GET /api/resume/list -> 200 (0.15s)
+2026-06-03 08:23:03,015 - backend.main - INFO - GET /api/resume/4 -> 200 (0.08s)
+2026-06-03 08:23:29,287 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-03 08:23:29,289 - backend.services.llm_service - INFO - 收到 LLM API 响应: 状态码=200
+2026-06-03 08:23:29,292 - backend.main - INFO - POST /api/optimize/check -> 200 (85.06s)
+2026-06-03 08:23:31,485 - backend.main - INFO - GET /api/resume/4/export/docx -> 200 (0.13s)
+2026-06-03 08:23:40,207 - backend.main - INFO - GET /api/resume/4/versions -> 200 (0.20s)
+2026-06-03 08:23:42,656 - backend.main - INFO - GET /api/knowledge/list -> 200 (0.20s)
+2026-06-03 08:23:42,790 - backend.main - INFO - GET /api/knowledge/stats -> 200 (0.33s)
+2026-06-03 08:24:04,731 - backend.main - INFO - GET /api/resume/list -> 200 (0.05s)
+2026-06-03 08:24:06,212 - backend.main - INFO - GET /api/resume/1 -> 200 (0.08s)
+2026-06-03 08:24:16,952 - backend.main - INFO - 正在关闭 AI 简历优化助手...
+2026-06-03 08:36:06,202 - backend.main - INFO - 正在启动 AI 简历优化助手...
+2026-06-03 08:36:06,221 - backend.main - INFO - 数据库初始化完成
+2026-06-03 08:36:07,694 - backend.main - INFO - GET / -> 200 (1.16s)
+2026-06-03 08:36:09,594 - backend.main - INFO - GET /api/auth/me -> 200 (0.79s)
+2026-06-03 08:36:09,702 - backend.main - INFO - GET /favicon.ico -> 404 (0.01s)
+2026-06-03 08:36:09,979 - backend.main - INFO - GET /api/wallet -> 200 (0.15s)
+2026-06-03 08:36:11,464 - backend.main - INFO - GET /api/wallet -> 200 (0.04s)
+2026-06-03 08:36:46,466 - backend.services.ocr_service - INFO - 开始 OCR 识别，图片大小: 421.7KB
+2026-06-03 08:37:18,374 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-03 08:37:18,379 - backend.services.ocr_service - INFO - OCR 识别完成，识别文字长度: 1160 字符
+2026-06-03 08:37:18,388 - backend.routers.optimize - INFO - 预检 OCR 识别完成，提取 1160 字符
+2026-06-03 08:37:20,051 - backend.services.llm_service - INFO - 发送 LLM API 请求: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions, 模型: qwen3.7-max, 尝试: 1/4
+2026-06-03 08:37:25,811 - backend.main - INFO - GET /api/wallet -> 200 (0.07s)
+2026-06-03 08:37:25,942 - backend.main - INFO - GET /api/wallet/transactions -> 200 (0.11s)
+2026-06-03 08:37:26,238 - backend.main - INFO - GET /api/payment/orders -> 200 (0.28s)
+2026-06-03 08:37:29,531 - backend.services.payment_service - INFO - 创建充值订单: ORD20260603083729D1097AC7, 用户=6, 套餐=large
+2026-06-03 08:37:29,532 - backend.main - INFO - POST /api/payment/create -> 201 (0.10s)
+2026-06-03 08:37:31,097 - backend.services.payment_service - INFO - 创建充值订单: ORD202606030837318ADD5497, 用户=6, 套餐=large
+2026-06-03 08:37:31,098 - backend.main - INFO - POST /api/payment/create -> 201 (0.05s)
+2026-06-03 08:37:33,967 - backend.main - INFO - GET /api/resume/list -> 200 (0.06s)
+2026-06-03 08:37:36,699 - backend.main - INFO - GET /api/knowledge/list -> 200 (0.09s)
+2026-06-03 08:37:36,802 - backend.main - INFO - GET /api/knowledge/stats -> 200 (0.19s)
+2026-06-03 08:37:41,187 - backend.main - INFO - GET /api/resume/list -> 200 (0.08s)
+2026-06-03 08:37:42,149 - backend.main - INFO - GET /api/resume/4 -> 200 (0.06s)
+2026-06-03 08:37:52,193 - backend.main - INFO - GET /api/resume/4/export/docx -> 200 (0.12s)
+2026-06-03 08:38:24,860 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-03 08:38:24,862 - backend.services.llm_service - INFO - 收到 LLM API 响应: 状态码=200
+2026-06-03 08:38:24,865 - backend.main - INFO - POST /api/optimize/check -> 200 (98.50s)
+2026-06-03 08:39:47,591 - backend.main - INFO - 正在关闭 AI 简历优化助手...
+2026-06-03 09:58:02,177 - backend.main - INFO - 正在启动 AI 简历优化助手...
+2026-06-03 09:58:02,203 - backend.main - INFO - 数据库初始化完成
+2026-06-03 09:58:03,928 - backend.main - INFO - GET / -> 200 (0.13s)
+2026-06-03 09:58:07,522 - backend.main - INFO - GET /api/wallet -> 200 (0.67s)
+2026-06-03 09:58:07,746 - backend.main - INFO - GET /favicon.ico -> 404 (0.00s)
+2026-06-03 09:58:15,265 - backend.main - INFO - GET /api/auth/me -> 200 (0.10s)
+2026-06-03 09:58:15,516 - backend.main - INFO - GET /api/wallet -> 200 (0.09s)
+2026-06-03 09:58:21,416 - backend.main - INFO - GET /api/wallet -> 200 (0.06s)
+2026-06-03 09:59:05,316 - backend.services.ocr_service - INFO - 开始 OCR 识别，图片大小: 421.7KB
+2026-06-03 09:59:12,335 - backend.routers.optimize - INFO - 收到优化请求: user_id=6, has_text=False, has_file=True, city=西安, strength=3
+2026-06-03 09:59:12,336 - backend.routers.optimize - INFO - 收到图片文件: b136621c-9010-4a70-8862-1c2351f43790.png, 类型: image/png, 大小: 431870 bytes
+2026-06-03 09:59:12,348 - backend.services.ocr_service - INFO - 开始 OCR 识别，图片大小: 421.7KB
+2026-06-03 09:59:19,708 - backend.main - INFO - GET /api/resume/list -> 200 (0.14s)
+2026-06-03 09:59:21,539 - backend.main - INFO - GET /api/resume/4 -> 200 (0.21s)
+2026-06-03 09:59:28,747 - backend.main - INFO - GET /api/resume/4/export/docx -> 200 (0.21s)
+2026-06-03 09:59:32,785 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-03 09:59:32,787 - backend.services.ocr_service - INFO - OCR 识别完成，识别文字长度: 1168 字符
+2026-06-03 09:59:32,790 - backend.routers.optimize - INFO - 预检 OCR 识别完成，提取 1168 字符
+2026-06-03 09:59:34,734 - backend.services.llm_service - INFO - 发送 LLM API 请求: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions, 模型: qwen3.7-max, 尝试: 1/4
+2026-06-03 09:59:38,516 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-03 09:59:38,523 - backend.services.ocr_service - INFO - OCR 识别完成，识别文字长度: 1166 字符
+2026-06-03 09:59:38,530 - backend.routers.optimize - INFO - OCR 识别成功，识别文字长度: 1166 字符
+2026-06-03 09:59:38,549 - backend.services.optimize_service - INFO - 开始优化流程: user_id=6, title=admin_20260603095938
+2026-06-03 09:59:38,614 - backend.services.payment_service - INFO - 消费点数: 用户=6, 数量=1, 描述=简历优化: admin_20260603095938
+2026-06-03 09:59:38,651 - backend.services.optimize_service - INFO - 正在调用 LLM API 优化简历...
+2026-06-03 09:59:38,652 - backend.services.llm_service - INFO - 调用 LLM 优化简历，模型: qwen3.7-max, 超时: 3000.0s
+2026-06-03 09:59:38,662 - backend.services.llm_service - INFO - 发送 LLM API 请求: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions, 模型: qwen3.7-max, 尝试: 1/4
+2026-06-03 09:59:47,426 - backend.main - INFO - GET /api/knowledge/list -> 200 (0.10s)
+2026-06-03 09:59:47,512 - backend.main - INFO - GET /api/knowledge/stats -> 200 (0.17s)
+2026-06-03 10:00:08,553 - backend.main - INFO - GET /api/knowledge/list -> 200 (0.12s)
+2026-06-03 10:00:08,562 - backend.main - INFO - GET /api/knowledge/stats -> 200 (0.13s)
+2026-06-03 10:00:09,847 - backend.main - INFO - GET /api/stats/dashboard -> 200 (0.08s)
+2026-06-03 10:00:15,378 - backend.main - INFO - GET /api/wallet -> 200 (0.05s)
+2026-06-03 10:00:15,504 - backend.main - INFO - GET /api/wallet/transactions -> 200 (0.11s)
+2026-06-03 10:00:15,567 - backend.main - INFO - GET /api/payment/orders -> 200 (0.05s)
+2026-06-03 10:01:09,853 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-03 10:01:09,865 - backend.services.llm_service - INFO - 收到 LLM API 响应: 状态码=200
+2026-06-03 10:01:09,873 - backend.main - INFO - POST /api/optimize/check -> 200 (124.63s)
+2026-06-03 10:02:05,126 - backend.main - INFO - GET / -> 200 (55.24s)
+2026-06-03 10:02:05,194 - backend.main - INFO - GET /api/wallet -> 200 (0.07s)
+2026-06-03 10:02:05,330 - backend.main - INFO - GET /api/knowledge/list -> 200 (0.20s)
+2026-06-03 10:02:05,331 - backend.main - INFO - GET /api/resume/list -> 200 (0.20s)
+2026-06-03 10:02:05,340 - backend.main - INFO - GET /api/knowledge/stats -> 200 (0.21s)
+2026-06-03 10:02:07,430 - backend.main - INFO - GET /api/wallet -> 200 (0.05s)
+2026-06-03 10:02:07,644 - backend.main - INFO - GET /api/wallet/transactions -> 200 (0.04s)
+2026-06-03 10:02:07,746 - backend.main - INFO - GET /api/payment/orders -> 200 (0.05s)
+2026-06-03 10:02:26,341 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-03 10:02:26,345 - backend.services.llm_service - INFO - 收到 LLM API 响应: 状态码=200
+2026-06-03 10:02:26,348 - backend.services.llm_service - INFO - LLM 响应长度: 5428 字符
+2026-06-03 10:02:26,352 - backend.services.optimize_service - INFO - LLM API 调用完成，优化分数: 88.0
+2026-06-03 10:02:26,367 - backend.services.llm_service - INFO - 发送 LLM API 请求: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions, 模型: qwen3.7-max, 尝试: 1/4
+2026-06-03 10:03:10,454 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-03 10:03:10,456 - backend.services.llm_service - INFO - 收到 LLM API 响应: 状态码=200
+2026-06-03 10:03:10,465 - backend.services.optimize_service - INFO - 从简历 5 提取了 6 条知识点
+2026-06-03 10:03:10,510 - backend.services.optimize_service - INFO - 简历优化完成: ID=5, 分数=88.0, 知识点提取=6
+2026-06-03 10:03:10,512 - backend.main - INFO - POST /api/optimize -> 200 (238.24s)
+2026-06-03 10:06:37,043 - backend.main - INFO - GET /api/wallet -> 200 (0.11s)
+2026-06-03 10:06:57,952 - backend.main - INFO - GET /api/resume/list -> 200 (0.05s)
+2026-06-03 10:06:59,084 - backend.main - INFO - GET /api/knowledge/stats -> 200 (0.06s)
+2026-06-03 10:06:59,211 - backend.main - INFO - GET /api/knowledge/list -> 200 (0.06s)
+2026-06-03 10:07:04,253 - backend.main - INFO - GET /api/knowledge/list -> 200 (0.05s)
+2026-06-03 10:07:04,266 - backend.main - INFO - GET /api/knowledge/stats -> 200 (0.06s)
+2026-06-03 10:07:05,931 - backend.main - INFO - GET /api/knowledge/list -> 200 (0.05s)
+2026-06-03 10:07:05,935 - backend.main - INFO - GET /api/knowledge/stats -> 200 (0.05s)
+2026-06-03 10:07:07,075 - backend.main - INFO - GET /api/knowledge/list -> 200 (0.09s)
+2026-06-03 10:07:07,087 - backend.main - INFO - GET /api/knowledge/stats -> 200 (0.11s)
+2026-06-03 10:07:13,288 - backend.main - INFO - GET /api/knowledge/list -> 200 (0.10s)
+2026-06-03 10:07:13,295 - backend.main - INFO - GET /api/knowledge/stats -> 200 (0.10s)
+2026-06-03 10:07:18,765 - backend.main - INFO - GET /api/knowledge/50 -> 200 (0.04s)
+2026-06-03 10:07:25,678 - backend.main - INFO - GET /api/knowledge/51 -> 200 (0.09s)
+2026-06-03 10:07:32,068 - backend.main - INFO - GET /api/knowledge/34 -> 200 (0.04s)
+2026-06-03 10:31:56,481 - backend.main - INFO - GET /api/wallet -> 200 (0.19s)
+2026-06-03 10:33:12,606 - backend.services.auth_service - INFO - 用户登录成功: admin (ID: 6)
+2026-06-03 10:33:12,611 - backend.main - INFO - POST /api/auth/login -> 200 (0.40s)
+2026-06-03 10:33:12,781 - backend.main - INFO - GET /api/wallet -> 200 (0.06s)
+2026-06-03 10:33:19,045 - backend.main - INFO - GET /api/auth/me -> 200 (0.04s)
+2026-06-03 10:33:19,351 - backend.main - INFO - GET /api/wallet -> 200 (0.14s)
+2026-06-03 10:33:30,727 - backend.main - INFO - GET /api/wallet -> 200 (0.03s)
+2026-06-03 10:33:30,778 - backend.main - INFO - GET /api/wallet/transactions -> 200 (0.03s)
+2026-06-03 10:33:30,848 - backend.main - INFO - GET /api/payment/orders -> 200 (0.05s)
+2026-06-03 10:33:38,078 - backend.services.payment_service - INFO - 创建充值订单: ORD20260603103338B70C2137, 用户=6, 套餐=medium
+2026-06-03 10:33:38,079 - backend.main - INFO - POST /api/payment/create -> 201 (0.03s)
+2026-06-03 10:33:45,226 - backend.main - INFO - POST /api/payment/ORD202606030837318ADD5497/confirm -> 410 (0.04s)
+2026-06-03 10:33:51,577 - backend.main - INFO - GET /api/stats/dashboard -> 200 (0.02s)
+2026-06-03 10:33:53,412 - backend.main - INFO - GET /api/knowledge/list -> 200 (0.20s)
+2026-06-03 10:33:53,571 - backend.main - INFO - GET /api/knowledge/stats -> 200 (0.14s)
+2026-06-03 10:33:54,719 - backend.main - INFO - GET /api/resume/list -> 200 (0.05s)
+2026-06-03 11:37:44,935 - backend.main - INFO - GET /api/wallet -> 200 (0.31s)
+2026-06-03 11:38:06,676 - backend.main - INFO - GET /api/resume/list -> 200 (0.14s)
+2026-06-03 11:38:10,629 - backend.routers.resume - INFO - 用户 6 删除简历: id=1, 关联删除 0 个子版本
+2026-06-03 11:38:10,636 - backend.main - INFO - DELETE /api/resume/1 -> 204 (0.18s)
+2026-06-03 11:38:10,762 - backend.main - INFO - GET /api/resume/list -> 200 (0.05s)
+2026-06-03 11:38:11,752 - backend.main - INFO - GET /api/knowledge/list -> 200 (0.12s)
+2026-06-03 11:38:11,849 - backend.main - INFO - GET /api/knowledge/stats -> 200 (0.08s)
+2026-06-03 11:38:12,371 - backend.main - INFO - GET /api/resume/list -> 200 (0.08s)
+2026-06-03 11:38:16,219 - backend.main - INFO - GET /api/resume/list -> 200 (0.04s)
+2026-06-03 11:38:17,537 - backend.main - INFO - GET /api/resume/list -> 200 (0.03s)
+2026-06-03 11:38:18,833 - backend.main - INFO - GET /api/resume/list -> 200 (0.04s)
+2026-06-03 11:38:20,163 - backend.main - INFO - GET /api/resume/list -> 200 (0.03s)
+2026-06-03 11:38:22,352 - backend.main - INFO - GET /api/resume/list -> 200 (0.03s)
+2026-06-03 11:38:23,385 - backend.main - INFO - GET /api/resume/list -> 200 (0.03s)
+2026-06-03 11:38:25,917 - backend.main - INFO - GET /api/auth/me -> 200 (0.03s)
+2026-06-03 11:38:26,167 - backend.main - INFO - GET /api/wallet -> 200 (0.14s)
+2026-06-03 11:38:30,018 - backend.main - INFO - GET /api/stats/dashboard -> 200 (0.05s)
+2026-06-03 11:38:34,978 - backend.main - INFO - GET /api/knowledge/list -> 200 (0.05s)
+2026-06-03 11:38:35,091 - backend.main - INFO - GET /api/knowledge/stats -> 200 (0.11s)
+2026-06-03 11:38:36,427 - backend.main - INFO - GET /api/resume/list -> 200 (0.04s)
+2026-06-03 11:38:37,793 - backend.main - INFO - GET /api/knowledge/list -> 200 (0.56s)
+2026-06-03 11:38:37,808 - backend.main - INFO - GET /api/knowledge/stats -> 200 (0.58s)
+2026-06-03 11:38:49,919 - backend.main - INFO - GET /api/resume/list -> 200 (0.08s)
+2026-06-03 11:42:02,690 - backend.main - INFO - GET /api/resume/4 -> 200 (0.06s)
+2026-06-03 11:42:29,273 - backend.services.llm_service - INFO - 发送 LLM API 请求: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions, 模型: qwen3.7-max, 尝试: 1/4
+2026-06-03 11:42:43,043 - backend.main - INFO - GET /api/wallet -> 200 (0.15s)
+2026-06-03 11:43:22,961 - backend.main - INFO - GET /api/wallet -> 200 (0.03s)
+2026-06-03 11:43:23,026 - backend.main - INFO - GET /api/payment/orders -> 200 (0.05s)
+2026-06-03 11:43:23,075 - backend.main - INFO - GET /api/wallet/transactions -> 200 (0.04s)
+2026-06-03 11:43:26,217 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-03 11:43:26,224 - backend.services.llm_service - INFO - 收到 LLM API 响应: 状态码=200
+2026-06-03 11:43:26,271 - backend.routers.optimize - INFO - 对话微调更新简历 4 的优化文本
+2026-06-03 11:43:26,272 - backend.main - INFO - POST /api/optimize/chat -> 200 (57.28s)
+2026-06-03 11:43:27,944 - backend.services.payment_service - INFO - 创建充值订单: ORD2026060311432775C501ED, 用户=6, 套餐=large
+2026-06-03 11:43:27,946 - backend.main - INFO - POST /api/payment/create -> 201 (0.03s)
+2026-06-03 11:43:29,105 - backend.services.payment_service - INFO - 订单支付成功: ORD2026060311432775C501ED, 充值 100 点
+2026-06-03 11:43:29,107 - backend.main - INFO - POST /api/payment/ORD2026060311432775C501ED/confirm -> 200 (0.16s)
+2026-06-03 11:43:29,228 - backend.main - INFO - GET /api/wallet -> 200 (0.09s)
+2026-06-03 11:43:29,311 - backend.main - INFO - GET /api/wallet/transactions -> 200 (0.06s)
+2026-06-03 11:43:29,366 - backend.main - INFO - GET /api/payment/orders -> 200 (0.11s)
+2026-06-03 11:43:31,272 - backend.services.payment_service - INFO - 创建充值订单: ORD202606031143311F901597, 用户=6, 套餐=large
+2026-06-03 11:43:31,274 - backend.main - INFO - POST /api/payment/create -> 201 (0.06s)
+2026-06-03 11:43:32,344 - backend.services.payment_service - INFO - 订单支付成功: ORD202606031143311F901597, 充值 100 点
+2026-06-03 11:43:32,346 - backend.main - INFO - POST /api/payment/ORD202606031143311F901597/confirm -> 200 (0.23s)
+2026-06-03 11:43:32,436 - backend.main - INFO - GET /api/wallet -> 200 (0.05s)
+2026-06-03 11:43:32,535 - backend.main - INFO - GET /api/wallet/transactions -> 200 (0.07s)
+2026-06-03 11:43:32,538 - backend.main - INFO - GET /api/payment/orders -> 200 (0.07s)
+2026-06-03 11:43:42,104 - backend.main - INFO - GET /api/wallet -> 200 (0.13s)
+2026-06-03 11:43:48,846 - backend.main - INFO - GET /api/knowledge/list -> 200 (0.08s)
+2026-06-03 11:43:49,053 - backend.main - INFO - GET /api/knowledge/stats -> 200 (0.13s)
+2026-06-03 11:43:49,542 - backend.main - INFO - GET /api/resume/list -> 200 (0.04s)
+2026-06-03 11:43:51,796 - backend.main - INFO - GET /api/wallet -> 200 (0.08s)
+2026-06-03 11:43:52,066 - backend.main - INFO - GET /api/wallet/transactions -> 200 (0.17s)
+2026-06-03 11:43:52,142 - backend.main - INFO - GET /api/payment/orders -> 200 (0.06s)
+2026-06-03 11:44:02,539 - backend.main - INFO - GET /api/wallet -> 200 (0.08s)
+2026-06-03 11:44:10,291 - backend.services.ocr_service - INFO - 开始 OCR 识别，图片大小: 647.6KB
+2026-06-03 11:44:31,010 - backend.routers.optimize - INFO - 收到优化请求: user_id=6, has_text=False, has_file=True, city=西安, strength=3
+2026-06-03 11:44:31,019 - backend.routers.optimize - INFO - 收到图片文件: 79312b52fc4bea7bc8824ca9546abe32.png, 类型: image/png, 大小: 663151 bytes
+2026-06-03 11:44:31,041 - backend.services.ocr_service - INFO - 开始 OCR 识别，图片大小: 647.6KB
+2026-06-03 11:44:39,762 - backend.main - INFO - GET /api/resume/list -> 200 (0.23s)
+2026-06-03 11:44:39,822 - backend.main - INFO - GET /api/resume/5 -> 200 (0.29s)
+2026-06-03 11:44:40,131 - backend.main - INFO - GET /api/resume/4 -> 200 (0.22s)
+2026-06-03 11:44:40,270 - backend.main - INFO - GET /api/resume/list -> 200 (0.35s)
+2026-06-03 11:44:47,155 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-03 11:44:47,161 - backend.services.ocr_service - INFO - OCR 识别完成，识别文字长度: 1130 字符
+2026-06-03 11:44:47,170 - backend.routers.optimize - INFO - 预检 OCR 识别完成，提取 1130 字符
+2026-06-03 11:44:47,172 - backend.services.llm_service - INFO - 发送 LLM API 请求: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions, 模型: qwen3.7-max, 尝试: 1/4
+2026-06-03 11:44:58,465 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-03 11:44:58,467 - backend.services.ocr_service - INFO - OCR 识别完成，识别文字长度: 1137 字符
+2026-06-03 11:44:58,471 - backend.routers.optimize - INFO - OCR 识别成功，识别文字长度: 1137 字符
+2026-06-03 11:44:58,479 - backend.services.optimize_service - INFO - 开始优化流程: user_id=6, title=admin_20260603114458
+2026-06-03 11:44:58,494 - backend.services.payment_service - INFO - 消费点数: 用户=6, 数量=1, 描述=简历优化: admin_20260603114458
+2026-06-03 11:44:58,505 - backend.services.optimize_service - INFO - 正在调用 LLM API 优化简历...
+2026-06-03 11:44:58,508 - backend.services.llm_service - INFO - 调用 LLM 优化简历，模型: qwen3.7-max, 超时: 3000.0s
+2026-06-03 11:44:58,509 - backend.services.llm_service - INFO - 发送 LLM API 请求: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions, 模型: qwen3.7-max, 尝试: 1/4
+2026-06-03 11:45:20,010 - backend.main - INFO - GET /api/resume/4/export/docx -> 200 (0.15s)
+2026-06-03 11:45:36,894 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-03 11:45:36,897 - backend.services.llm_service - INFO - 收到 LLM API 响应: 状态码=200
+2026-06-03 11:45:36,898 - backend.main - INFO - POST /api/optimize/check -> 200 (86.71s)
+2026-06-03 11:46:06,791 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-03 11:46:06,803 - backend.services.llm_service - INFO - 收到 LLM API 响应: 状态码=200
+2026-06-03 11:46:06,803 - backend.services.llm_service - INFO - LLM 响应长度: 7271 字符
+2026-06-03 11:46:06,804 - backend.services.optimize_service - INFO - LLM API 调用完成，优化分数: 78.0
+2026-06-03 11:46:06,816 - backend.services.llm_service - INFO - 发送 LLM API 请求: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions, 模型: qwen3.7-max, 尝试: 1/4
+2026-06-03 11:46:15,946 - backend.main - INFO - GET /api/resume/4/versions -> 200 (0.15s)
+2026-06-03 11:46:36,764 - backend.main - INFO - GET /api/resume/list -> 200 (0.06s)
+2026-06-03 11:46:39,373 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-03 11:46:39,376 - backend.services.llm_service - INFO - 收到 LLM API 响应: 状态码=200
+2026-06-03 11:46:39,407 - backend.services.optimize_service - INFO - 从简历 6 提取了 6 条知识点
+2026-06-03 11:46:39,430 - backend.services.optimize_service - INFO - 简历优化完成: ID=6, 分数=78.0, 知识点提取=6
+2026-06-03 11:46:39,432 - backend.main - INFO - POST /api/optimize -> 200 (128.53s)
+2026-06-03 11:46:42,653 - backend.main - INFO - GET /api/knowledge/list -> 200 (0.11s)
+2026-06-03 11:46:42,659 - backend.main - INFO - GET /api/knowledge/stats -> 200 (0.11s)
+2026-06-03 11:46:47,079 - backend.main - INFO - GET /api/knowledge/56 -> 200 (0.02s)
+2026-06-03 11:47:02,934 - backend.main - INFO - GET /api/stats/dashboard -> 200 (0.03s)
+2026-06-03 11:48:56,813 - backend.main - INFO - GET /api/wallet -> 200 (0.04s)
+2026-06-03 11:48:56,814 - backend.main - INFO - GET /api/auth/me -> 200 (0.04s)
+2026-06-03 11:48:56,850 - backend.main - INFO - GET /api/wallet -> 200 (0.02s)
+2026-06-03 11:48:57,896 - backend.main - INFO - 正在关闭 AI 简历优化助手...
+2026-06-07 01:27:20,201 - backend.main - INFO - 正在启动 AI 简历优化助手...
+2026-06-07 01:27:20,220 - backend.main - INFO - 数据库初始化完成
+2026-06-07 01:27:30,192 - backend.main - INFO - GET / -> 200 (0.13s)
+2026-06-07 01:27:31,767 - backend.main - INFO - GET /api/wallet -> 401 (0.07s)
+2026-06-07 01:27:32,247 - backend.main - INFO - GET /favicon.ico -> 404 (0.00s)
+2026-06-07 01:31:47,335 - backend.main - INFO - 正在关闭 AI 简历优化助手...
+2026-06-07 01:52:38,013 - backend.main - INFO - 正在启动 AI 简历优化助手...
+2026-06-07 01:52:38,039 - backend.main - INFO - 数据库初始化完成
+2026-06-07 01:57:43,521 - backend.main - INFO - POST /api/auth/login -> 401 (0.07s)
+2026-06-07 01:57:43,959 - backend.main - INFO - GET /docs -> 200 (0.00s)
+2026-06-07 01:57:50,361 - backend.main - INFO - GET / -> 200 (0.19s)
+2026-06-07 01:57:50,625 - backend.main - INFO - GET /.well-known/appspecific/com.chrome.devtools.json -> 404 (0.00s)
+2026-06-07 01:57:52,143 - backend.main - INFO - GET /favicon.ico -> 404 (0.00s)
+2026-06-07 01:57:53,317 - backend.services.auth_service - INFO - 用户登录成功: admin (ID: 6)
+2026-06-07 01:57:53,404 - backend.main - INFO - POST /api/auth/login -> 200 (0.60s)
+2026-06-07 01:57:54,600 - backend.main - INFO - GET /api/wallet -> 200 (0.13s)
+2026-06-07 01:59:07,131 - backend.services.auth_service - INFO - 用户登录成功: admin (ID: 6)
+2026-06-07 01:59:41,938 - backend.main - INFO - POST /api/auth/login -> 200 (35.60s)
+2026-06-07 01:59:42,055 - backend.main - INFO - GET / -> 200 (0.03s)
+2026-06-07 01:59:42,332 - backend.main - INFO - GET /api/wallet -> 200 (0.08s)
+2026-06-07 01:59:49,272 - backend.services.auth_service - INFO - 用户登录成功: admin (ID: 6)
+2026-06-07 01:59:49,292 - backend.main - INFO - POST /api/auth/login -> 200 (0.76s)
+2026-06-07 01:59:49,741 - backend.main - INFO - GET /api/wallet -> 200 (0.17s)
+2026-06-07 02:00:18,149 - backend.services.auth_service - INFO - 用户登录成功: admin (ID: 6)
+2026-06-07 02:00:18,156 - backend.main - INFO - POST /api/auth/login -> 200 (0.60s)
+2026-06-07 02:00:18,525 - backend.main - INFO - GET /api/wallet -> 200 (0.18s)
+2026-06-07 02:00:25,352 - backend.main - INFO - GET /api/resume/list -> 200 (0.21s)
+2026-06-07 02:00:29,924 - backend.main - INFO - GET /api/resume/6 -> 200 (0.20s)
+2026-06-07 02:00:58,457 - backend.main - INFO - GET /api/resume/6/export/docx -> 200 (0.32s)
+2026-06-07 02:01:05,411 - backend.main - INFO - GET /api/knowledge/list -> 200 (0.45s)
+2026-06-07 02:01:05,997 - backend.main - INFO - GET /api/knowledge/stats -> 200 (0.59s)
+2026-06-07 02:01:34,652 - backend.routers.knowledge - INFO - 导出知识库: 56 条
+2026-06-07 02:01:34,660 - backend.main - INFO - GET /api/knowledge/export -> 200 (0.10s)
+2026-06-07 02:01:39,005 - backend.main - INFO - GET /api/stats/dashboard -> 200 (0.22s)
+2026-06-07 02:01:46,466 - backend.main - INFO - GET /api/auth/me -> 200 (0.06s)
+2026-06-07 02:01:46,673 - backend.main - INFO - GET /api/wallet -> 200 (0.08s)
+2026-06-07 02:01:52,882 - backend.main - INFO - GET /api/wallet -> 200 (0.23s)
+2026-06-07 02:01:53,143 - backend.main - INFO - GET /api/payment/orders -> 200 (0.17s)
+2026-06-07 02:01:53,529 - backend.main - INFO - GET /api/wallet/transactions -> 200 (0.37s)
+2026-06-07 02:01:55,291 - backend.services.payment_service - INFO - 创建充值订单: ORD20260607020155419F0F22, 用户=6, 套餐=small
+2026-06-07 02:01:55,296 - backend.main - INFO - POST /api/payment/create -> 201 (0.15s)
+2026-06-07 02:01:57,347 - backend.services.payment_service - INFO - 订单支付成功: ORD20260607020155419F0F22, 充值 10 点
+2026-06-07 02:01:57,356 - backend.main - INFO - POST /api/payment/ORD20260607020155419F0F22/confirm -> 200 (0.49s)
+2026-06-07 02:01:57,856 - backend.main - INFO - GET /api/wallet -> 200 (0.33s)
+2026-06-07 02:01:58,179 - backend.main - INFO - GET /api/wallet/transactions -> 200 (0.22s)
+2026-06-07 02:01:58,407 - backend.main - INFO - GET /api/payment/orders -> 200 (0.22s)
+2026-06-07 02:01:58,892 - backend.services.payment_service - INFO - 创建充值订单: ORD20260607020158CE9D958E, 用户=6, 套餐=large
+2026-06-07 02:01:58,899 - backend.main - INFO - POST /api/payment/create -> 201 (0.14s)
+2026-06-07 02:02:00,347 - backend.services.payment_service - INFO - 订单支付成功: ORD20260607020158CE9D958E, 充值 100 点
+2026-06-07 02:02:00,352 - backend.main - INFO - POST /api/payment/ORD20260607020158CE9D958E/confirm -> 200 (0.38s)
+2026-06-07 02:02:00,726 - backend.main - INFO - GET /api/wallet -> 200 (0.19s)
+2026-06-07 02:02:01,175 - backend.main - INFO - GET /api/wallet/transactions -> 200 (0.34s)
+2026-06-07 02:02:01,192 - backend.main - INFO - GET /api/payment/orders -> 200 (0.35s)
+2026-06-07 02:02:07,857 - backend.main - INFO - GET /api/wallet -> 200 (0.08s)
+2026-06-07 02:03:38,379 - backend.services.ocr_service - INFO - 开始 OCR 识别，图片大小: 421.7KB
+2026-06-07 02:04:09,310 - backend.routers.optimize - INFO - 收到优化请求: user_id=6, has_text=False, has_file=True, city=西安, strength=3
+2026-06-07 02:04:09,311 - backend.routers.optimize - INFO - 收到图片文件: b136621c-9010-4a70-8862-1c2351f43790.png, 类型: image/png, 大小: 431870 bytes
+2026-06-07 02:04:09,339 - backend.services.ocr_service - INFO - 开始 OCR 识别，图片大小: 421.7KB
+2026-06-07 02:04:14,837 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-07 02:04:14,844 - backend.services.ocr_service - INFO - OCR 识别完成，识别文字长度: 1147 字符
+2026-06-07 02:04:14,852 - backend.routers.optimize - INFO - 预检 OCR 识别完成，提取 1147 字符
+2026-06-07 02:04:21,868 - backend.services.llm_service - INFO - 发送 LLM API 请求: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions, 模型: qwen3.7-max, 尝试: 1/4
+2026-06-07 02:04:23,539 - backend.main - INFO - GET / -> 200 (0.01s)
+2026-06-07 02:04:26,507 - backend.main - INFO - GET /api/resume/list -> 200 (0.16s)
+2026-06-07 02:04:32,311 - backend.main - INFO - GET /api/resume/5 -> 200 (0.12s)
+2026-06-07 02:04:40,672 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-07 02:04:40,677 - backend.services.ocr_service - INFO - OCR 识别完成，识别文字长度: 1159 字符
+2026-06-07 02:04:40,685 - backend.routers.optimize - INFO - OCR 识别成功，识别文字长度: 1159 字符
+2026-06-07 02:04:40,715 - backend.services.optimize_service - INFO - 开始优化流程: user_id=6, title=admin_20260607020440
+2026-06-07 02:04:40,818 - backend.services.payment_service - INFO - 消费点数: 用户=6, 数量=1, 描述=简历优化: admin_20260607020440
+2026-06-07 02:04:40,949 - backend.services.optimize_service - INFO - 正在调用 LLM API 优化简历...
+2026-06-07 02:04:40,951 - backend.services.llm_service - INFO - 调用 LLM 优化简历，模型: qwen3.7-max, 超时: 3000.0s
+2026-06-07 02:04:40,961 - backend.services.llm_service - INFO - 发送 LLM API 请求: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions, 模型: qwen3.7-max, 尝试: 1/4
+2026-06-07 02:04:56,524 - backend.main - INFO - GET /api/wallet -> 200 (0.09s)
+2026-06-07 02:04:56,673 - backend.main - INFO - GET /api/wallet/transactions -> 200 (0.05s)
+2026-06-07 02:04:56,750 - backend.main - INFO - GET /api/payment/orders -> 200 (0.06s)
+2026-06-07 02:04:59,414 - backend.main - INFO - GET /api/resume/5 -> 200 (0.16s)
+2026-06-07 02:05:19,046 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-07 02:05:19,150 - backend.services.llm_service - INFO - 收到 LLM API 响应: 状态码=200
+2026-06-07 02:05:19,488 - backend.main - INFO - POST /api/optimize/check -> 200 (101.78s)
+2026-06-07 02:05:45,507 - backend.routers.optimize - INFO - 收到优化请求: user_id=6, has_text=False, has_file=True, city=西安, strength=3
+2026-06-07 02:05:45,509 - backend.routers.optimize - INFO - 收到图片文件: b136621c-9010-4a70-8862-1c2351f43790.png, 类型: image/png, 大小: 431870 bytes
+2026-06-07 02:05:45,552 - backend.services.ocr_service - INFO - 开始 OCR 识别，图片大小: 421.7KB
+2026-06-07 02:06:10,400 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-07 02:06:10,411 - backend.services.ocr_service - INFO - OCR 识别完成，识别文字长度: 1167 字符
+2026-06-07 02:06:10,438 - backend.routers.optimize - INFO - OCR 识别成功，识别文字长度: 1167 字符
+2026-06-07 02:06:10,448 - backend.services.optimize_service - INFO - 开始优化流程: user_id=6, title=admin_20260607020610
+2026-06-07 02:07:10,240 - backend.services.optimize_service - ERROR - 优化过程异常，回滚事务: (sqlite3.OperationalError) database is locked
+[SQL: INSERT INTO point_transactions (user_id, amount, balance_after, type, description, reference_id) VALUES (?, ?, ?, ?, ?, ?) RETURNING id, created_at]
+[parameters: (6, -1, 436, 'consume', '简历优化: admin_20260607020610', None)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-06-07 02:07:10,290 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-07 02:07:10,349 - backend.services.llm_service - INFO - 收到 LLM API 响应: 状态码=200
+2026-06-07 02:07:10,354 - backend.services.llm_service - INFO - LLM 响应长度: 4623 字符
+2026-06-07 02:07:10,369 - backend.services.optimize_service - INFO - LLM API 调用完成，优化分数: 88.0
+2026-06-07 02:07:10,404 - backend.services.llm_service - INFO - 发送 LLM API 请求: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions, 模型: qwen3.7-max, 尝试: 1/4
+2026-06-07 02:07:10,413 - backend.main - INFO - POST /api/optimize -> 500 (85.06s)
+2026-06-07 02:07:41,546 - backend.main - INFO - GET /.well-known/appspecific/com.chrome.devtools.json -> 404 (0.00s)
+2026-06-07 02:07:58,399 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-07 02:07:58,408 - backend.services.llm_service - INFO - 收到 LLM API 响应: 状态码=200
+2026-06-07 02:07:58,439 - backend.services.optimize_service - INFO - 从简历 7 提取了 5 条知识点
+2026-06-07 02:07:58,541 - backend.services.optimize_service - INFO - 简历优化完成: ID=7, 分数=88.0, 知识点提取=5
+2026-06-07 02:07:58,547 - backend.main - INFO - POST /api/optimize -> 200 (229.40s)
+2026-06-07 02:08:02,393 - backend.main - INFO - GET /api/wallet -> 200 (0.17s)
+2026-06-07 02:08:02,647 - backend.main - INFO - GET /api/wallet/transactions -> 200 (0.17s)
+2026-06-07 02:08:02,779 - backend.main - INFO - GET /api/payment/orders -> 200 (0.10s)
+2026-06-07 02:08:04,153 - backend.main - INFO - GET /api/resume/list -> 200 (0.14s)
+2026-06-07 02:08:08,108 - backend.main - INFO - GET /api/wallet -> 200 (0.09s)
+2026-06-07 02:08:13,640 - backend.routers.optimize - INFO - 收到优化请求: user_id=6, has_text=False, has_file=True, city=西安, strength=3
+2026-06-07 02:08:13,642 - backend.routers.optimize - INFO - 收到图片文件: b136621c-9010-4a70-8862-1c2351f43790.png, 类型: image/png, 大小: 431870 bytes
+2026-06-07 02:08:13,684 - backend.services.ocr_service - INFO - 开始 OCR 识别，图片大小: 421.7KB
+2026-06-07 02:08:40,032 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-07 02:08:40,037 - backend.services.ocr_service - INFO - OCR 识别完成，识别文字长度: 1166 字符
+2026-06-07 02:08:40,052 - backend.routers.optimize - INFO - OCR 识别成功，识别文字长度: 1166 字符
+2026-06-07 02:08:40,054 - backend.services.optimize_service - INFO - 开始优化流程: user_id=6, title=admin_20260607020840
+2026-06-07 02:08:40,140 - backend.services.payment_service - INFO - 消费点数: 用户=6, 数量=1, 描述=简历优化: admin_20260607020840
+2026-06-07 02:08:40,162 - backend.services.optimize_service - INFO - 正在调用 LLM API 优化简历...
+2026-06-07 02:08:40,166 - backend.services.llm_service - INFO - 调用 LLM 优化简历，模型: qwen3.7-max, 超时: 3000.0s
+2026-06-07 02:08:40,173 - backend.services.llm_service - INFO - 发送 LLM API 请求: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions, 模型: qwen3.7-max, 尝试: 1/4
+2026-06-07 02:10:09,921 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-07 02:10:09,933 - backend.services.llm_service - INFO - 收到 LLM API 响应: 状态码=200
+2026-06-07 02:10:09,939 - backend.services.llm_service - INFO - LLM 响应长度: 3724 字符
+2026-06-07 02:10:09,959 - backend.services.optimize_service - INFO - LLM API 调用完成，优化分数: 88.0
+2026-06-07 02:10:09,990 - backend.services.llm_service - INFO - 发送 LLM API 请求: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions, 模型: qwen3.7-max, 尝试: 1/4
+2026-06-07 02:10:48,507 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-07 02:10:48,515 - backend.services.llm_service - INFO - 收到 LLM API 响应: 状态码=200
+2026-06-07 02:10:48,542 - backend.services.optimize_service - INFO - 从简历 8 提取了 5 条知识点
+2026-06-07 02:10:48,624 - backend.services.optimize_service - INFO - 简历优化完成: ID=8, 分数=88.0, 知识点提取=5
+2026-06-07 02:10:48,627 - backend.main - INFO - POST /api/optimize -> 200 (155.13s)
+2026-06-07 02:10:50,250 - backend.main - INFO - GET /api/resume/8 -> 200 (0.23s)
+2026-06-07 02:11:05,237 - backend.main - INFO - GET /api/wallet -> 200 (0.22s)
+2026-06-07 02:11:15,126 - backend.routers.optimize - INFO - 收到优化请求: user_id=6, has_text=False, has_file=True, city=西安, strength=3
+2026-06-07 02:11:15,220 - backend.routers.optimize - INFO - 收到图片文件: b136621c-9010-4a70-8862-1c2351f43790.png, 类型: image/png, 大小: 431870 bytes
+2026-06-07 02:11:15,240 - backend.services.ocr_service - INFO - 开始 OCR 识别，图片大小: 421.7KB
+2026-06-07 02:11:42,584 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-07 02:11:42,594 - backend.services.ocr_service - INFO - OCR 识别完成，识别文字长度: 1168 字符
+2026-06-07 02:11:42,600 - backend.routers.optimize - INFO - OCR 识别成功，识别文字长度: 1168 字符
+2026-06-07 02:11:42,650 - backend.services.optimize_service - INFO - 开始优化流程: user_id=6, title=admin_20260607021142
+2026-06-07 02:11:42,711 - backend.services.payment_service - INFO - 消费点数: 用户=6, 数量=1, 描述=简历优化: admin_20260607021142
+2026-06-07 02:11:42,741 - backend.services.optimize_service - INFO - 正在调用 LLM API 优化简历...
+2026-06-07 02:11:42,743 - backend.services.llm_service - INFO - 调用 LLM 优化简历，模型: qwen3.7-max, 超时: 3000.0s
+2026-06-07 02:11:42,751 - backend.services.llm_service - INFO - 发送 LLM API 请求: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions, 模型: qwen3.7-max, 尝试: 1/4
+2026-06-07 02:13:27,228 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-07 02:13:27,236 - backend.services.llm_service - INFO - 收到 LLM API 响应: 状态码=200
+2026-06-07 02:13:27,239 - backend.services.llm_service - INFO - LLM 响应长度: 4552 字符
+2026-06-07 02:13:27,241 - backend.services.optimize_service - INFO - LLM API 调用完成，优化分数: 88.0
+2026-06-07 02:13:27,282 - backend.services.llm_service - INFO - 发送 LLM API 请求: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions, 模型: qwen3.7-max, 尝试: 1/4
+2026-06-07 02:13:56,175 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-07 02:13:56,181 - backend.services.llm_service - INFO - 收到 LLM API 响应: 状态码=200
+2026-06-07 02:13:56,199 - backend.services.optimize_service - INFO - 从简历 9 提取了 6 条知识点
+2026-06-07 02:13:56,325 - backend.services.optimize_service - INFO - 简历优化完成: ID=9, 分数=88.0, 知识点提取=6
+2026-06-07 02:13:56,333 - backend.main - INFO - POST /api/optimize -> 200 (161.39s)
+2026-06-07 02:13:58,243 - backend.main - INFO - GET /api/resume/9 -> 200 (0.32s)
+2026-06-07 02:15:10,335 - backend.main - INFO - GET /api/stats/dashboard -> 200 (0.05s)
+2026-06-07 02:15:10,879 - backend.main - INFO - GET /api/knowledge/list -> 200 (0.20s)
+2026-06-07 02:15:10,905 - backend.main - INFO - GET /api/knowledge/stats -> 200 (0.22s)
+2026-06-07 02:15:12,447 - backend.main - INFO - GET /api/resume/list -> 200 (0.05s)
+2026-06-07 02:15:21,883 - backend.main - INFO - 正在关闭 AI 简历优化助手...
+2026-06-07 02:20:49,546 - backend.main - INFO - 正在启动 AI 简历优化助手...
+2026-06-07 02:20:49,586 - backend.main - INFO - 数据库初始化完成
+2026-06-07 02:20:51,514 - backend.services.auth_service - INFO - 用户登录成功: admin (ID: 6)
+2026-06-07 02:20:51,564 - backend.main - INFO - POST /api/auth/login -> 200 (1.62s)
+2026-06-07 02:20:52,137 - backend.main - INFO - GET /api/wallet -> 200 (0.22s)
+2026-06-07 02:20:52,152 - backend.main - INFO - GET /favicon.ico -> 404 (0.01s)
+2026-06-07 02:21:33,204 - backend.services.ocr_service - INFO - 开始 OCR 识别，图片大小: 421.7KB
+2026-06-07 02:21:42,679 - backend.main - INFO - GET /api/resume/list -> 200 (0.19s)
+2026-06-07 02:21:45,661 - backend.main - INFO - GET /api/resume/9 -> 200 (0.19s)
+2026-06-07 02:22:01,658 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-07 02:22:01,663 - backend.services.ocr_service - INFO - OCR 识别完成，识别文字长度: 1166 字符
+2026-06-07 02:22:01,681 - backend.routers.optimize - INFO - 预检 OCR 识别完成，提取 1166 字符
+2026-06-07 02:22:07,717 - backend.services.llm_service - INFO - 发送 LLM API 请求: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions, 模型: qwen3.7-max, 尝试: 1/4
+2026-06-07 02:22:18,101 - backend.main - INFO - GET /api/resume/9/export/docx -> 200 (0.23s)
+2026-06-07 02:22:23,641 - backend.main - INFO - GET /api/knowledge/list -> 200 (0.25s)
+2026-06-07 02:22:23,808 - backend.main - INFO - GET /api/knowledge/stats -> 200 (0.15s)
+2026-06-07 02:22:27,318 - backend.main - INFO - GET /api/knowledge/72 -> 200 (0.11s)
+2026-06-07 02:22:41,958 - backend.routers.knowledge - INFO - 导出知识库: 72 条
+2026-06-07 02:22:41,962 - backend.main - INFO - GET /api/knowledge/export -> 200 (0.06s)
+2026-06-07 02:22:45,786 - backend.main - INFO - GET /api/knowledge/list -> 200 (0.12s)
+2026-06-07 02:22:45,875 - backend.main - INFO - GET /api/knowledge/stats -> 200 (0.08s)
+2026-06-07 02:22:46,955 - backend.main - INFO - GET /api/knowledge/list -> 200 (0.17s)
+2026-06-07 02:22:46,960 - backend.main - INFO - GET /api/knowledge/stats -> 200 (0.17s)
+2026-06-07 02:22:48,446 - backend.main - INFO - GET /api/stats/dashboard -> 200 (0.25s)
+2026-06-07 02:22:54,593 - backend.main - INFO - GET /api/wallet -> 200 (0.12s)
+2026-06-07 02:22:55,059 - backend.main - INFO - GET /api/wallet/transactions -> 200 (0.31s)
+2026-06-07 02:22:55,251 - backend.main - INFO - GET /api/payment/orders -> 200 (0.17s)
+2026-06-07 02:22:56,026 - backend.services.payment_service - INFO - 创建充值订单: ORD2026060702225531EE2FCF, 用户=6, 套餐=medium
+2026-06-07 02:22:56,029 - backend.main - INFO - POST /api/payment/create -> 201 (0.13s)
+2026-06-07 02:22:57,589 - backend.services.payment_service - INFO - 订单支付成功: ORD2026060702225531EE2FCF, 充值 50 点
+2026-06-07 02:22:57,593 - backend.main - INFO - POST /api/payment/ORD2026060702225531EE2FCF/confirm -> 200 (0.51s)
+2026-06-07 02:22:58,014 - backend.main - INFO - GET /api/wallet -> 200 (0.28s)
+2026-06-07 02:22:58,495 - backend.main - INFO - GET /api/wallet/transactions -> 200 (0.36s)
+2026-06-07 02:22:58,526 - backend.main - INFO - GET /api/payment/orders -> 200 (0.39s)
+2026-06-07 02:22:58,902 - backend.services.payment_service - INFO - 创建充值订单: ORD2026060702225830FE437A, 用户=6, 套餐=small
+2026-06-07 02:22:58,923 - backend.main - INFO - POST /api/payment/create -> 201 (0.34s)
+2026-06-07 02:23:00,391 - backend.services.payment_service - INFO - 订单支付成功: ORD2026060702225830FE437A, 充值 10 点
+2026-06-07 02:23:00,399 - backend.main - INFO - POST /api/payment/ORD2026060702225830FE437A/confirm -> 200 (0.41s)
+2026-06-07 02:23:00,462 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-07 02:23:00,481 - backend.services.llm_service - INFO - 收到 LLM API 响应: 状态码=200
+2026-06-07 02:23:00,511 - backend.main - INFO - POST /api/optimize/check -> 200 (87.57s)
+2026-06-07 02:23:00,877 - backend.main - INFO - GET /api/wallet -> 200 (0.26s)
+2026-06-07 02:23:01,279 - backend.main - INFO - GET /api/wallet/transactions -> 200 (0.22s)
+2026-06-07 02:23:01,520 - backend.main - INFO - GET /api/payment/orders -> 200 (0.19s)
+2026-06-07 02:23:12,060 - backend.main - INFO - GET /api/auth/me -> 200 (0.18s)
+2026-06-07 02:23:12,455 - backend.main - INFO - GET /api/wallet -> 200 (0.18s)
+2026-06-07 02:23:19,656 - backend.main - INFO - GET /api/wallet -> 200 (0.16s)
+2026-06-07 02:23:44,517 - backend.routers.jobs - INFO - 用户 admin 搜索岗位: query=前端工程师
+2026-06-07 02:23:44,521 - backend.main - INFO - GET /api/jobs/search -> 200 (0.18s)
+2026-06-07 02:23:50,714 - backend.routers.optimize - INFO - 收到优化请求: user_id=6, has_text=False, has_file=True, city=西安, strength=4
+2026-06-07 02:23:50,714 - backend.routers.optimize - INFO - 收到图片文件: b136621c-9010-4a70-8862-1c2351f43790.png, 类型: image/png, 大小: 431870 bytes
+2026-06-07 02:23:50,734 - backend.services.ocr_service - INFO - 开始 OCR 识别，图片大小: 421.7KB
+2026-06-07 02:24:16,811 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-07 02:30:14,172 - backend.services.ocr_service - INFO - OCR 识别完成，识别文字长度: 1169 字符
+2026-06-07 02:30:14,186 - backend.routers.optimize - INFO - OCR 识别成功，识别文字长度: 1169 字符
+2026-06-07 02:30:14,192 - backend.services.optimize_service - INFO - 开始优化流程: user_id=6, title=admin_20260607023014
+2026-06-07 02:30:14,244 - backend.services.payment_service - INFO - 消费点数: 用户=6, 数量=1, 描述=简历优化: admin_20260607023014
+2026-06-07 02:30:14,262 - backend.services.optimize_service - INFO - 正在调用 LLM API 优化简历...
+2026-06-07 02:30:14,263 - backend.services.llm_service - INFO - 调用 LLM 优化简历，模型: qwen3.7-max, 超时: 3000.0s
+2026-06-07 02:30:14,263 - backend.services.llm_service - INFO - 发送 LLM API 请求: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions, 模型: qwen3.7-max, 尝试: 1/4
+2026-06-07 02:47:39,613 - backend.main - INFO - 正在启动 AI 简历优化助手...
+2026-06-07 02:47:39,671 - backend.main - INFO - 数据库初始化完成
+2026-06-07 02:47:44,714 - backend.main - INFO - GET / -> 200 (0.25s)
+2026-06-07 02:47:45,739 - backend.main - INFO - GET /favicon.ico -> 404 (0.00s)
+2026-06-07 02:47:47,407 - backend.services.auth_service - INFO - 用户登录成功: admin (ID: 6)
+2026-06-07 02:47:47,470 - backend.main - INFO - POST /api/auth/login -> 200 (0.65s)
+2026-06-07 02:47:47,670 - backend.main - INFO - GET /api/wallet -> 200 (0.13s)
+2026-06-07 02:47:56,487 - backend.routers.optimize - INFO - 收到优化请求: user_id=6, has_text=False, has_file=True, city=None, strength=3
+2026-06-07 02:47:56,488 - backend.routers.optimize - INFO - 收到图片文件: b136621c-9010-4a70-8862-1c2351f43790.png, 类型: image/png, 大小: 431870 bytes
+2026-06-07 02:47:56,498 - backend.services.ocr_service - INFO - 开始 OCR 识别，图片大小: 421.7KB
+2026-06-07 02:48:02,639 - backend.main - INFO - GET /api/resume/list -> 200 (0.21s)
+2026-06-07 02:48:04,093 - backend.main - INFO - GET /api/wallet -> 200 (0.07s)
+2026-06-07 02:48:16,936 - backend.main - INFO - GET /api/resume/list -> 200 (0.10s)
+2026-06-07 02:48:17,267 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-07 02:48:17,271 - backend.services.ocr_service - INFO - OCR 识别完成，识别文字长度: 1167 字符
+2026-06-07 02:48:17,274 - backend.routers.optimize - INFO - OCR 识别成功，识别文字长度: 1167 字符
+2026-06-07 02:48:17,293 - backend.services.optimize_service - INFO - 开始优化流程: user_id=6, title=admin_20260607024817
+2026-06-07 02:48:17,346 - backend.services.payment_service - INFO - 消费点数: 用户=6, 数量=1, 描述=简历优化: admin_20260607024817
+2026-06-07 02:48:17,360 - backend.services.optimize_service - INFO - 正在调用 LLM API 优化简历...
+2026-06-07 02:48:17,361 - backend.services.llm_service - INFO - 调用 LLM 优化简历，模型: qwen3.7-max, 超时: 3000.0s
+2026-06-07 02:48:19,654 - backend.services.llm_service - INFO - 发送 LLM API 请求: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions, 模型: qwen3.7-max, 尝试: 1/4
+2026-06-07 02:48:19,788 - backend.main - INFO - GET /api/knowledge/list -> 200 (0.13s)
+2026-06-07 02:48:19,966 - backend.main - INFO - GET /api/knowledge/stats -> 200 (0.29s)
+2026-06-07 02:48:21,501 - backend.main - INFO - GET /api/resume/list -> 200 (0.18s)
+2026-06-07 02:48:23,002 - backend.main - INFO - GET /api/resume/9 -> 200 (0.06s)
+2026-06-07 02:50:18,193 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-07 02:50:18,196 - backend.services.llm_service - INFO - 收到 LLM API 响应: 状态码=200
+2026-06-07 02:50:18,197 - backend.services.llm_service - INFO - LLM 响应长度: 5290 字符
+2026-06-07 02:50:18,198 - backend.services.optimize_service - INFO - LLM API 调用完成，优化分数: 82.0
+2026-06-07 02:50:18,226 - backend.services.llm_service - INFO - 发送 LLM API 请求: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions, 模型: qwen3.7-max, 尝试: 1/4
+2026-06-07 02:50:50,885 - backend.main - INFO - GET /api/wallet -> 200 (0.17s)
+2026-06-07 02:50:57,105 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-07 02:50:57,106 - backend.services.llm_service - INFO - 收到 LLM API 响应: 状态码=200
+2026-06-07 02:50:57,112 - backend.services.optimize_service - INFO - 从简历 10 提取了 5 条知识点
+2026-06-07 02:50:57,137 - backend.services.optimize_service - INFO - 简历优化完成: ID=10, 分数=82.0, 知识点提取=5
+2026-06-07 02:50:57,139 - backend.main - INFO - POST /api/optimize -> 200 (180.70s)
+2026-06-07 02:50:59,027 - backend.main - INFO - GET /api/resume/10 -> 200 (0.02s)
+2026-06-07 02:51:04,733 - backend.main - INFO - 正在关闭 AI 简历优化助手...
+2026-06-07 02:51:08,197 - backend.main - INFO - 正在启动 AI 简历优化助手...
+2026-06-07 02:51:08,202 - backend.main - INFO - 数据库初始化完成
+2026-06-07 02:51:08,860 - backend.main - INFO - 正在关闭 AI 简历优化助手...
+2026-06-07 02:51:11,849 - backend.main - INFO - 正在启动 AI 简历优化助手...
+2026-06-07 02:51:11,868 - backend.main - INFO - 数据库初始化完成
+2026-06-07 02:51:21,831 - backend.main - INFO - 正在关闭 AI 简历优化助手...
+2026-06-07 02:51:24,513 - backend.main - INFO - 正在启动 AI 简历优化助手...
+2026-06-07 02:51:24,521 - backend.main - INFO - 数据库初始化完成
+2026-06-07 02:54:49,267 - backend.main - INFO - 正在关闭 AI 简历优化助手...
+2026-06-07 02:55:08,526 - backend.main - INFO - 正在启动 AI 简历优化助手...
+2026-06-07 02:55:08,540 - backend.main - INFO - 数据库初始化完成
+2026-06-07 02:55:10,057 - backend.main - INFO - GET / -> 200 (0.17s)
+2026-06-07 02:55:12,422 - backend.main - INFO - GET /api/wallet -> 200 (1.05s)
+2026-06-07 02:55:24,482 - backend.main - INFO - GET /api/resume/list -> 200 (0.17s)
+2026-06-07 02:55:25,403 - backend.main - INFO - GET /api/resume/10 -> 200 (0.08s)
+2026-06-07 02:55:27,022 - backend.main - INFO - GET /api/wallet -> 200 (0.04s)
+2026-06-07 02:55:34,039 - backend.routers.optimize - INFO - 收到优化请求: user_id=6, has_text=False, has_file=True, city=None, strength=3
+2026-06-07 02:55:34,042 - backend.routers.optimize - INFO - 收到图片文件: 79312b52fc4bea7bc8824ca9546abe32.png, 类型: image/png, 大小: 663151 bytes
+2026-06-07 02:55:34,062 - backend.services.ocr_service - INFO - 开始 OCR 识别，图片大小: 647.6KB
+2026-06-07 02:56:01,923 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-07 02:56:01,935 - backend.services.ocr_service - INFO - OCR 识别完成，识别文字长度: 1139 字符
+2026-06-07 02:56:01,938 - backend.routers.optimize - INFO - OCR 识别成功，识别文字长度: 1139 字符
+2026-06-07 02:56:01,941 - backend.services.optimize_service - INFO - 开始优化流程: user_id=6, title=admin_20260607025601
+2026-06-07 02:56:01,992 - backend.services.payment_service - INFO - 消费点数: 用户=6, 数量=1, 描述=简历优化: admin_20260607025601
+2026-06-07 02:56:02,016 - backend.services.optimize_service - INFO - 正在调用 LLM API 优化简历...
+2026-06-07 02:56:02,017 - backend.services.llm_service - INFO - 调用 LLM 优化简历，模型: qwen3.7-max, 超时: 3000.0s
+2026-06-07 02:56:03,542 - backend.services.llm_service - INFO - 发送 LLM API 请求: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions, 模型: qwen3.7-max, 尝试: 1/4
+2026-06-07 02:57:38,449 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-07 02:57:38,455 - backend.services.llm_service - INFO - 收到 LLM API 响应: 状态码=200
+2026-06-07 02:57:38,461 - backend.services.llm_service - INFO - LLM 响应长度: 3754 字符
+2026-06-07 02:57:38,468 - backend.services.optimize_service - INFO - LLM API 调用完成，优化分数: 88.0
+2026-06-07 02:57:38,484 - backend.services.llm_service - INFO - 发送 LLM API 请求: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions, 模型: qwen3.7-max, 尝试: 1/4
+2026-06-07 02:58:13,116 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-07 02:58:13,123 - backend.services.llm_service - INFO - 收到 LLM API 响应: 状态码=200
+2026-06-07 02:58:13,138 - backend.services.optimize_service - INFO - 从简历 11 提取了 5 条知识点
+2026-06-07 02:58:13,255 - backend.services.optimize_service - INFO - 简历优化完成: ID=11, 分数=88.0, 知识点提取=5
+2026-06-07 02:58:13,256 - backend.main - INFO - POST /api/optimize -> 200 (159.27s)
+2026-06-07 02:58:14,579 - backend.main - INFO - GET /api/resume/11 -> 200 (0.12s)
+2026-06-07 02:58:34,276 - backend.routers.resume - INFO - 用户 6 对简历 11 提交反馈: rating=5
+2026-06-07 02:58:34,285 - backend.main - INFO - POST /api/resume/11/feedback -> 201 (0.30s)
+2026-06-07 02:59:08,823 - backend.services.llm_service - INFO - 发送 LLM API 请求: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions, 模型: qwen3.7-max, 尝试: 1/4
+2026-06-07 02:59:34,882 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-07 02:59:34,887 - backend.services.llm_service - INFO - 收到 LLM API 响应: 状态码=200
+2026-06-07 02:59:35,033 - backend.routers.optimize - INFO - 对话微调更新简历 11 的优化文本
+2026-06-07 02:59:35,054 - backend.main - INFO - POST /api/optimize/chat -> 200 (26.51s)
+2026-06-07 03:00:25,326 - backend.main - INFO - 正在关闭 AI 简历优化助手...
+2026-06-07 19:05:54,203 - backend.main - INFO - 正在启动 AI 简历优化助手...
+2026-06-07 19:05:54,240 - backend.main - INFO - 数据库初始化完成
+2026-06-07 19:05:54,468 - backend.main - INFO - GET / -> 200 (0.11s)
+2026-06-07 19:05:56,151 - backend.main - INFO - GET /api/wallet -> 200 (0.32s)
+2026-06-07 19:05:56,164 - backend.main - INFO - GET /favicon.ico -> 404 (0.00s)
+2026-06-07 19:07:19,498 - backend.services.auth_service - INFO - 用户登录成功: admin (ID: 6)
+2026-06-07 19:07:19,526 - backend.main - INFO - POST /api/auth/login -> 200 (1.05s)
+2026-06-07 19:07:19,860 - backend.main - INFO - GET /api/wallet -> 200 (0.20s)
+2026-06-07 19:07:58,109 - backend.services.auth_service - INFO - 用户登录成功: admin (ID: 6)
+2026-06-07 19:07:58,124 - backend.main - INFO - POST /api/auth/login -> 200 (0.73s)
+2026-06-07 19:07:58,752 - backend.main - INFO - GET /api/wallet -> 200 (0.19s)
+2026-06-07 19:09:12,625 - backend.services.ocr_service - INFO - 开始 OCR 识别，图片大小: 421.7KB
+2026-06-07 19:09:18,522 - backend.routers.optimize - INFO - 收到优化请求: user_id=6, has_text=False, has_file=True, city=西安, strength=3
+2026-06-07 19:09:18,532 - backend.routers.optimize - INFO - 收到图片文件: b136621c-9010-4a70-8862-1c2351f43790.png, 类型: image/png, 大小: 431870 bytes
+2026-06-07 19:09:18,569 - backend.services.ocr_service - INFO - 开始 OCR 识别，图片大小: 421.7KB
+2026-06-07 19:09:24,384 - backend.routers.optimize - INFO - 收到优化请求: user_id=6, has_text=False, has_file=True, city=西安, strength=3
+2026-06-07 19:09:24,385 - backend.routers.optimize - INFO - 收到图片文件: b136621c-9010-4a70-8862-1c2351f43790.png, 类型: image/png, 大小: 431870 bytes
+2026-06-07 19:09:24,409 - backend.services.ocr_service - INFO - 开始 OCR 识别，图片大小: 421.7KB
+2026-06-07 19:09:30,225 - backend.main - INFO - GET /api/resume/list -> 200 (0.41s)
+2026-06-07 19:09:34,003 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-07 19:09:34,016 - backend.services.ocr_service - INFO - OCR 识别完成，识别文字长度: 1168 字符
+2026-06-07 19:09:34,074 - backend.routers.optimize - INFO - 预检 OCR 识别完成，提取 1168 字符
+2026-06-07 19:09:37,286 - backend.services.llm_service - INFO - 发送 LLM API 请求: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions, 模型: qwen3.7-max, 尝试: 1/4
+2026-06-07 19:09:37,443 - backend.main - INFO - GET /api/resume/11 -> 200 (0.15s)
+2026-06-07 19:09:40,298 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-07 19:09:40,302 - backend.services.ocr_service - INFO - OCR 识别完成，识别文字长度: 1166 字符
+2026-06-07 19:09:40,314 - backend.routers.optimize - INFO - OCR 识别成功，识别文字长度: 1166 字符
+2026-06-07 19:09:40,316 - backend.services.optimize_service - INFO - 开始优化流程: user_id=6, title=admin_20260607190940
+2026-06-07 19:09:40,363 - backend.services.payment_service - INFO - 消费点数: 用户=6, 数量=1, 描述=简历优化: admin_20260607190940
+2026-06-07 19:09:40,408 - backend.services.optimize_service - INFO - 正在调用 LLM API 优化简历...
+2026-06-07 19:09:40,409 - backend.services.llm_service - INFO - 调用 LLM 优化简历，模型: qwen3.7-max, 超时: 3000.0s
+2026-06-07 19:09:40,439 - backend.services.llm_service - INFO - 发送 LLM API 请求: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions, 模型: qwen3.7-max, 尝试: 1/4
+2026-06-07 19:09:48,702 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-07 19:09:48,706 - backend.services.ocr_service - INFO - OCR 识别完成，识别文字长度: 1148 字符
+2026-06-07 19:09:48,713 - backend.routers.optimize - INFO - OCR 识别成功，识别文字长度: 1148 字符
+2026-06-07 19:09:48,715 - backend.services.optimize_service - INFO - 开始优化流程: user_id=6, title=admin_20260607190948
+2026-06-07 19:10:47,129 - backend.services.optimize_service - ERROR - 优化过程异常，回滚事务: (sqlite3.OperationalError) database is locked
+[SQL: INSERT INTO point_transactions (user_id, amount, balance_after, type, description, reference_id) VALUES (?, ?, ?, ?, ?, ?) RETURNING id, created_at]
+[parameters: (6, -1, 491, 'consume', '简历优化: admin_20260607190948', None)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-06-07 19:10:47,137 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-07 19:10:47,142 - backend.services.llm_service - INFO - 收到 LLM API 响应: 状态码=200
+2026-06-07 19:10:47,159 - backend.main - INFO - POST /api/optimize/check -> 200 (94.64s)
+2026-06-07 19:10:47,462 - backend.main - INFO - POST /api/optimize -> 500 (83.13s)
+2026-06-07 19:10:48,794 - backend.main - INFO - GET /api/stats/dashboard -> 200 (1.39s)
+2026-06-07 19:10:48,797 - backend.main - INFO - GET /api/knowledge/list -> 200 (1.35s)
+2026-06-07 19:10:48,810 - backend.main - INFO - GET /api/knowledge/stats -> 200 (1.37s)
+2026-06-07 19:10:48,824 - backend.main - INFO - GET /api/resume/11/export/docx -> 200 (1.42s)
+2026-06-07 19:10:49,108 - backend.main - INFO - GET /api/resume/list -> 200 (0.78s)
+2026-06-07 19:10:49,123 - backend.main - INFO - GET /api/resume/11/export/docx -> 200 (0.79s)
+2026-06-07 19:10:49,452 - backend.main - INFO - GET /api/stats/dashboard -> 200 (0.34s)
+2026-06-07 19:10:49,466 - backend.main - INFO - GET /api/knowledge/list -> 200 (0.35s)
+2026-06-07 19:10:49,499 - backend.main - INFO - GET /api/knowledge/stats -> 200 (0.39s)
+2026-06-07 19:10:49,816 - backend.main - INFO - GET /api/resume/list -> 200 (0.69s)
+2026-06-07 19:10:50,044 - backend.main - INFO - GET /api/knowledge/list -> 200 (0.21s)
+2026-06-07 19:10:50,048 - backend.main - INFO - GET /api/knowledge/stats -> 200 (0.22s)
+2026-06-07 19:10:50,250 - backend.main - INFO - GET /api/knowledge/list -> 200 (0.18s)
+2026-06-07 19:10:50,283 - backend.main - INFO - GET /api/knowledge/stats -> 200 (0.19s)
+2026-06-07 19:10:51,288 - backend.main - INFO - GET /api/stats/dashboard -> 200 (0.97s)
+2026-06-07 19:10:51,302 - backend.main - INFO - GET /api/knowledge/list -> 200 (0.98s)
+2026-06-07 19:10:51,316 - backend.main - INFO - GET /api/knowledge/stats -> 200 (0.96s)
+2026-06-07 19:10:51,704 - backend.main - INFO - GET /api/knowledge/list -> 200 (0.29s)
+2026-06-07 19:10:51,725 - backend.main - INFO - GET /api/knowledge/stats -> 200 (0.30s)
+2026-06-07 19:10:53,974 - backend.main - INFO - GET /api/wallet -> 200 (0.46s)
+2026-06-07 19:11:08,195 - backend.main - INFO - GET /api/resume/list -> 200 (0.27s)
+2026-06-07 19:11:08,975 - backend.main - INFO - GET /api/knowledge/list -> 200 (0.14s)
+2026-06-07 19:11:09,230 - backend.main - INFO - GET /api/knowledge/stats -> 200 (0.19s)
+2026-06-07 19:11:09,908 - backend.main - INFO - GET /api/stats/dashboard -> 200 (0.21s)
+2026-06-07 19:11:11,291 - backend.main - INFO - GET /api/knowledge/list -> 200 (0.17s)
+2026-06-07 19:11:11,489 - backend.main - INFO - GET /api/knowledge/stats -> 200 (0.16s)
+2026-06-07 19:11:13,099 - backend.main - INFO - GET /api/wallet -> 200 (0.19s)
+2026-06-07 19:11:14,128 - backend.main - INFO - GET /api/resume/list -> 200 (0.20s)
+2026-06-07 19:11:14,963 - backend.main - INFO - GET /api/knowledge/list -> 200 (0.25s)
+2026-06-07 19:11:15,165 - backend.main - INFO - GET /api/knowledge/stats -> 200 (0.17s)
+2026-06-07 19:11:20,962 - backend.main - INFO - GET /api/resume/list -> 200 (0.24s)
+2026-06-07 19:11:21,369 - backend.main - INFO - GET /api/wallet -> 200 (0.12s)
+2026-06-07 19:11:29,125 - backend.main - INFO - GET /api/resume/list -> 200 (0.22s)
+2026-06-07 19:11:32,395 - backend.main - INFO - GET /api/wallet -> 200 (0.19s)
+2026-06-07 19:11:34,851 - backend.routers.optimize - INFO - 收到优化请求: user_id=6, has_text=False, has_file=True, city=西安, strength=3
+2026-06-07 19:11:34,915 - backend.routers.optimize - INFO - 收到图片文件: b136621c-9010-4a70-8862-1c2351f43790.png, 类型: image/png, 大小: 431870 bytes
+2026-06-07 19:11:34,928 - backend.services.ocr_service - INFO - 开始 OCR 识别，图片大小: 421.7KB
+2026-06-07 19:11:44,470 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-07 19:11:44,488 - backend.services.llm_service - INFO - 收到 LLM API 响应: 状态码=200
+2026-06-07 19:11:44,490 - backend.services.llm_service - INFO - LLM 响应长度: 4947 字符
+2026-06-07 19:11:44,505 - backend.services.optimize_service - INFO - LLM API 调用完成，优化分数: 88.0
+2026-06-07 19:11:44,523 - backend.services.llm_service - INFO - 发送 LLM API 请求: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions, 模型: qwen3.7-max, 尝试: 1/4
+2026-06-07 19:11:57,232 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-07 19:11:57,235 - backend.services.ocr_service - INFO - OCR 识别完成，识别文字长度: 1166 字符
+2026-06-07 19:11:57,241 - backend.routers.optimize - INFO - OCR 识别成功，识别文字长度: 1166 字符
+2026-06-07 19:11:57,277 - backend.services.optimize_service - INFO - 开始优化流程: user_id=6, title=admin_20260607191157
+2026-06-07 19:13:04,652 - backend.services.optimize_service - ERROR - 优化过程异常，回滚事务: (sqlite3.OperationalError) database is locked
+[SQL: INSERT INTO point_transactions (user_id, amount, balance_after, type, description, reference_id) VALUES (?, ?, ?, ?, ?, ?) RETURNING id, created_at]
+[parameters: (6, -1, 491, 'consume', '简历优化: admin_20260607191157', None)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-06-07 19:13:04,776 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-07 19:13:04,886 - backend.services.llm_service - INFO - 收到 LLM API 响应: 状态码=200
+2026-06-07 19:13:04,987 - backend.services.optimize_service - INFO - 从简历 12 提取了 5 条知识点
+2026-06-07 19:13:05,328 - backend.services.optimize_service - INFO - 简历优化完成: ID=12, 分数=88.0, 知识点提取=5
+2026-06-07 19:13:05,387 - backend.main - INFO - POST /api/optimize -> 200 (227.01s)
+2026-06-07 19:13:05,448 - backend.main - INFO - POST /api/optimize -> 500 (90.73s)
+2026-06-07 19:13:23,848 - backend.main - INFO - GET /api/resume/list -> 200 (0.20s)
+2026-06-07 19:13:25,804 - backend.main - INFO - GET /api/wallet -> 200 (0.26s)
+2026-06-07 19:13:26,680 - backend.main - INFO - GET /api/resume/list -> 200 (0.32s)
+2026-06-07 19:13:27,400 - backend.main - INFO - GET /api/resume/12 -> 200 (0.18s)
+2026-06-07 19:13:35,539 - backend.main - INFO - GET /api/wallet -> 200 (0.07s)
+2026-06-07 19:14:23,187 - backend.services.auth_service - INFO - 用户登录成功: admin (ID: 6)
+2026-06-07 19:14:23,225 - backend.main - INFO - POST /api/auth/login -> 200 (1.29s)
+2026-06-07 19:14:24,009 - backend.main - INFO - GET /api/wallet -> 200 (0.31s)
+2026-06-07 19:14:36,099 - backend.main - INFO - GET / -> 200 (0.01s)
+2026-06-07 19:14:40,021 - backend.main - INFO - GET /api/wallet -> 200 (0.08s)
+2026-06-07 19:14:52,130 - backend.main - INFO - GET /api/wallet -> 200 (0.30s)
+2026-06-07 19:14:52,459 - backend.main - INFO - GET /api/wallet/transactions -> 200 (0.18s)
+2026-06-07 19:14:52,612 - backend.main - INFO - GET /api/payment/orders -> 200 (0.14s)
+2026-06-07 19:14:54,764 - backend.main - INFO - GET /api/wallet -> 200 (0.17s)
+2026-06-07 19:15:27,373 - backend.services.auth_service - INFO - 用户登录成功: admin (ID: 6)
+2026-06-07 19:15:27,386 - backend.main - INFO - POST /api/auth/login -> 200 (0.76s)
+2026-06-07 19:15:27,831 - backend.main - INFO - GET /api/wallet -> 200 (0.25s)
+2026-06-07 19:16:10,121 - backend.services.ocr_service - INFO - 开始 OCR 识别，图片大小: 421.7KB
+2026-06-07 19:16:16,904 - backend.routers.optimize - INFO - 收到优化请求: user_id=6, has_text=False, has_file=True, city=西安, strength=3
+2026-06-07 19:16:16,917 - backend.routers.optimize - INFO - 收到图片文件: b136621c-9010-4a70-8862-1c2351f43790.png, 类型: image/png, 大小: 431870 bytes
+2026-06-07 19:16:16,952 - backend.services.ocr_service - INFO - 开始 OCR 识别，图片大小: 421.7KB
+2026-06-07 19:16:22,774 - backend.routers.optimize - INFO - 收到优化请求: user_id=6, has_text=False, has_file=True, city=西安, strength=3
+2026-06-07 19:16:22,775 - backend.routers.optimize - INFO - 收到图片文件: b136621c-9010-4a70-8862-1c2351f43790.png, 类型: image/png, 大小: 431870 bytes
+2026-06-07 19:16:22,825 - backend.services.ocr_service - INFO - 开始 OCR 识别，图片大小: 421.7KB
+2026-06-07 19:16:27,362 - backend.main - INFO - GET /api/resume/list -> 200 (0.27s)
+2026-06-07 19:16:30,095 - backend.main - INFO - GET /api/resume/12 -> 200 (0.22s)
+2026-06-07 19:16:35,521 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-07 19:16:35,539 - backend.services.ocr_service - INFO - OCR 识别完成，识别文字长度: 1168 字符
+2026-06-07 19:16:35,545 - backend.routers.optimize - INFO - 预检 OCR 识别完成，提取 1168 字符
+2026-06-07 19:16:35,545 - backend.services.llm_service - INFO - 发送 LLM API 请求: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions, 模型: qwen3.7-max, 尝试: 1/4
+2026-06-07 19:16:42,829 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-07 19:16:42,834 - backend.services.ocr_service - INFO - OCR 识别完成，识别文字长度: 1168 字符
+2026-06-07 19:16:42,840 - backend.routers.optimize - INFO - OCR 识别成功，识别文字长度: 1168 字符
+2026-06-07 19:16:42,841 - backend.services.optimize_service - INFO - 开始优化流程: user_id=6, title=admin_20260607191642
+2026-06-07 19:16:42,882 - backend.services.payment_service - INFO - 消费点数: 用户=6, 数量=1, 描述=简历优化: admin_20260607191642
+2026-06-07 19:16:42,899 - backend.services.optimize_service - INFO - 正在调用 LLM API 优化简历...
+2026-06-07 19:16:42,899 - backend.services.llm_service - INFO - 调用 LLM 优化简历，模型: qwen3.7-max, 超时: 3000.0s
+2026-06-07 19:16:42,908 - backend.services.llm_service - INFO - 发送 LLM API 请求: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions, 模型: qwen3.7-max, 尝试: 1/4
+2026-06-07 19:16:47,119 - backend.main - INFO - GET /api/resume/list -> 200 (0.14s)
+2026-06-07 19:16:48,119 - backend.main - INFO - GET /api/resume/11 -> 200 (0.26s)
+2026-06-07 19:16:50,428 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-07 19:16:50,435 - backend.services.ocr_service - INFO - OCR 识别完成，识别文字长度: 1164 字符
+2026-06-07 19:16:50,462 - backend.routers.optimize - INFO - OCR 识别成功，识别文字长度: 1164 字符
+2026-06-07 19:16:50,479 - backend.services.optimize_service - INFO - 开始优化流程: user_id=6, title=admin_20260607191650
+2026-06-07 19:17:52,279 - backend.services.optimize_service - ERROR - 优化过程异常，回滚事务: (sqlite3.OperationalError) database is locked
+[SQL: INSERT INTO point_transactions (user_id, amount, balance_after, type, description, reference_id) VALUES (?, ?, ?, ?, ?, ?) RETURNING id, created_at]
+[parameters: (6, -1, 490, 'consume', '简历优化: admin_20260607191650', None)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-06-07 19:17:52,322 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-07 19:17:52,337 - backend.services.llm_service - INFO - 收到 LLM API 响应: 状态码=200
+2026-06-07 19:17:52,354 - backend.main - INFO - POST /api/optimize/check -> 200 (102.38s)
+2026-06-07 19:17:52,369 - backend.main - INFO - POST /api/optimize -> 500 (89.65s)
+2026-06-07 19:17:53,223 - backend.main - INFO - GET /api/resume/11/export/docx -> 200 (0.92s)
+2026-06-07 19:17:54,144 - backend.main - INFO - GET /api/knowledge/stats -> 200 (1.78s)
+2026-06-07 19:17:54,173 - backend.main - INFO - GET /api/knowledge/list -> 200 (1.80s)
+2026-06-07 19:17:54,183 - backend.main - INFO - GET /api/stats/dashboard -> 200 (1.81s)
+2026-06-07 19:17:54,797 - backend.main - INFO - GET /api/resume/list -> 200 (1.58s)
+2026-06-07 19:17:54,889 - backend.main - INFO - GET /api/auth/me -> 200 (1.67s)
+2026-06-07 19:17:55,973 - backend.main - INFO - GET /api/stats/dashboard -> 200 (1.09s)
+2026-06-07 19:17:55,985 - backend.main - INFO - GET /api/knowledge/list -> 200 (1.11s)
+2026-06-07 19:17:55,998 - backend.main - INFO - GET /api/knowledge/stats -> 200 (1.11s)
+2026-06-07 19:17:56,981 - backend.main - INFO - GET /api/knowledge/stats -> 200 (1.01s)
+2026-06-07 19:17:57,037 - backend.main - INFO - GET /api/knowledge/list -> 200 (1.07s)
+2026-06-07 19:17:57,613 - backend.main - INFO - GET /api/stats/dashboard -> 200 (1.59s)
+2026-06-07 19:17:57,639 - backend.main - INFO - GET /api/knowledge/stats -> 200 (0.67s)
+2026-06-07 19:17:57,787 - backend.main - INFO - GET /api/knowledge/list -> 200 (0.82s)
+2026-06-07 19:17:58,063 - backend.main - INFO - GET /api/stats/dashboard -> 200 (0.46s)
+2026-06-07 19:17:58,071 - backend.main - INFO - GET /api/wallet -> 200 (0.46s)
+2026-06-07 19:17:58,573 - backend.main - INFO - GET /api/knowledge/list -> 200 (0.76s)
+2026-06-07 19:17:58,611 - backend.main - INFO - GET /api/knowledge/stats -> 200 (0.55s)
+2026-06-07 19:17:58,638 - backend.main - INFO - GET /api/stats/dashboard -> 200 (0.58s)
+2026-06-07 19:17:58,930 - backend.main - INFO - GET /api/knowledge/list -> 200 (0.36s)
+2026-06-07 19:17:58,985 - backend.main - INFO - GET /api/knowledge/stats -> 200 (0.38s)
+2026-06-07 19:17:59,456 - backend.main - INFO - GET /api/stats/dashboard -> 200 (0.78s)
+2026-06-07 19:17:59,482 - backend.main - INFO - GET /api/knowledge/stats -> 200 (0.67s)
+2026-06-07 19:17:59,508 - backend.main - INFO - GET /api/knowledge/list -> 200 (0.70s)
+2026-06-07 19:18:00,175 - backend.main - INFO - GET /api/stats/dashboard -> 200 (0.72s)
+2026-06-07 19:18:00,199 - backend.main - INFO - GET /api/knowledge/list -> 200 (0.73s)
+2026-06-07 19:18:01,405 - backend.main - INFO - GET /api/knowledge/stats -> 200 (1.85s)
+2026-06-07 19:18:01,444 - backend.main - INFO - GET /api/auth/me -> 200 (1.78s)
+2026-06-07 19:18:01,460 - backend.main - INFO - GET /api/stats/dashboard -> 200 (1.79s)
+2026-06-07 19:18:02,124 - backend.main - INFO - GET /api/resume/list -> 200 (0.69s)
+2026-06-07 19:18:02,158 - backend.main - INFO - GET /api/wallet -> 200 (0.77s)
+2026-06-07 19:18:02,301 - backend.main - INFO - GET /api/wallet/transactions -> 200 (0.82s)
+2026-06-07 19:18:02,357 - backend.main - INFO - GET /api/payment/orders -> 200 (0.85s)
+2026-06-07 19:18:02,530 - backend.main - INFO - GET /api/knowledge/stats -> 200 (0.60s)
+2026-06-07 19:18:03,105 - backend.main - INFO - GET /api/stats/dashboard -> 200 (0.58s)
+2026-06-07 19:18:03,130 - backend.main - INFO - GET /api/knowledge/list -> 200 (0.61s)
+2026-06-07 19:18:03,142 - backend.main - INFO - GET /api/resume/list -> 200 (0.61s)
+2026-06-07 19:18:03,195 - backend.main - INFO - GET /api/wallet -> 200 (0.64s)
+2026-06-07 19:18:03,373 - backend.main - INFO - GET /api/knowledge/stats -> 200 (0.80s)
+2026-06-07 19:18:04,072 - backend.main - INFO - GET /api/knowledge/list -> 200 (0.71s)
+2026-06-07 19:18:04,097 - backend.main - INFO - GET /api/stats/dashboard -> 200 (0.69s)
+2026-06-07 19:18:04,116 - backend.main - INFO - GET /api/knowledge/list -> 200 (0.71s)
+2026-06-07 19:18:04,282 - backend.main - INFO - GET /api/wallet -> 200 (0.86s)
+2026-06-07 19:18:04,362 - backend.main - INFO - GET /api/knowledge/stats -> 200 (0.94s)
+2026-06-07 19:18:04,938 - backend.main - INFO - GET /api/stats/dashboard -> 200 (0.58s)
+2026-06-07 19:18:05,040 - backend.main - INFO - GET /api/knowledge/list -> 200 (0.64s)
+2026-06-07 19:18:05,082 - backend.main - INFO - GET /api/wallet -> 200 (0.68s)
+2026-06-07 19:18:05,123 - backend.main - INFO - GET /api/knowledge/stats -> 200 (0.71s)
+2026-06-07 19:18:05,677 - backend.main - INFO - GET /api/stats/dashboard -> 200 (0.54s)
+2026-06-07 19:18:05,702 - backend.main - INFO - GET /api/knowledge/list -> 200 (0.55s)
+2026-06-07 19:18:05,721 - backend.main - INFO - GET /api/knowledge/stats -> 200 (0.57s)
+2026-06-07 19:18:06,876 - backend.main - INFO - GET /api/knowledge/stats -> 200 (1.10s)
+2026-06-07 19:18:06,907 - backend.main - INFO - GET /api/knowledge/list -> 200 (1.13s)
+2026-06-07 19:18:06,926 - backend.main - INFO - GET /api/stats/dashboard -> 200 (1.16s)
+2026-06-07 19:18:43,401 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-07 19:18:43,414 - backend.services.llm_service - INFO - 收到 LLM API 响应: 状态码=200
+2026-06-07 19:18:43,452 - backend.services.llm_service - INFO - LLM 响应长度: 3794 字符
+2026-06-07 19:18:43,468 - backend.services.optimize_service - INFO - LLM API 调用完成，优化分数: 85.0
+2026-06-07 19:18:43,473 - backend.services.llm_service - INFO - 发送 LLM API 请求: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions, 模型: qwen3.7-max, 尝试: 1/4
+2026-06-07 19:19:31,301 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-07 19:19:31,308 - backend.services.llm_service - INFO - 收到 LLM API 响应: 状态码=200
+2026-06-07 19:19:31,337 - backend.services.optimize_service - INFO - 从简历 13 提取了 6 条知识点
+2026-06-07 19:19:31,515 - backend.services.optimize_service - INFO - 简历优化完成: ID=13, 分数=85.0, 知识点提取=6
+2026-06-07 19:19:31,529 - backend.main - INFO - POST /api/optimize -> 200 (194.79s)
+2026-06-07 19:19:58,850 - backend.main - INFO - GET / -> 200 (0.01s)
+2026-06-07 19:20:02,092 - backend.main - INFO - GET /api/wallet -> 200 (0.08s)
+2026-06-07 19:20:13,402 - backend.main - INFO - GET /api/resume/list -> 200 (0.21s)
+2026-06-07 19:20:20,029 - backend.main - INFO - GET /api/resume/13 -> 200 (0.15s)
+2026-06-07 19:20:29,531 - backend.main - INFO - GET /api/resume/list -> 200 (0.43s)
+2026-06-07 19:20:29,890 - backend.main - INFO - GET /api/resume/12 -> 200 (0.17s)
+2026-06-07 19:20:40,529 - backend.main - INFO - GET /api/resume/list -> 200 (0.16s)
+2026-06-07 19:20:41,431 - backend.main - INFO - GET /api/resume/11 -> 200 (0.24s)
+2026-06-07 19:20:47,858 - backend.main - INFO - GET /api/resume/list -> 200 (0.32s)
+2026-06-07 19:20:49,313 - backend.main - INFO - GET /api/resume/10 -> 200 (0.29s)
+2026-06-07 19:20:55,934 - backend.main - INFO - GET /api/resume/list -> 200 (0.12s)
+2026-06-07 19:20:56,929 - backend.main - INFO - GET /api/resume/12 -> 200 (0.18s)
+2026-06-07 19:23:36,935 - backend.main - INFO - 正在关闭 AI 简历优化助手...
+2026-06-07 19:23:39,485 - backend.main - INFO - 正在启动 AI 简历优化助手...
+2026-06-07 19:23:39,489 - backend.main - INFO - 数据库初始化完成
+2026-06-07 19:23:46,630 - backend.main - INFO - 正在关闭 AI 简历优化助手...
+2026-06-07 19:23:48,745 - backend.main - INFO - 正在启动 AI 简历优化助手...
+2026-06-07 19:23:48,750 - backend.main - INFO - 数据库初始化完成
+2026-06-07 19:25:37,431 - backend.main - INFO - 正在关闭 AI 简历优化助手...
+2026-06-07 19:25:52,743 - backend.main - INFO - 正在启动 AI 简历优化助手...
+2026-06-07 19:25:52,754 - backend.main - INFO - 数据库初始化完成
+2026-06-07 19:30:24,956 - backend.main - INFO - GET /api/wallet -> 200 (0.20s)
+2026-06-07 19:30:25,115 - backend.main - INFO - GET /api/wallet/transactions -> 200 (0.13s)
+2026-06-07 19:30:25,119 - backend.main - INFO - GET /api/payment/orders -> 200 (0.13s)
+2026-06-07 19:30:26,073 - backend.main - INFO - GET /api/wallet -> 200 (0.04s)
+2026-06-07 19:31:06,673 - backend.services.auth_service - INFO - 用户登录成功: admin (ID: 6)
+2026-06-07 19:31:06,680 - backend.main - INFO - POST /api/auth/login -> 200 (0.85s)
+2026-06-07 19:31:07,155 - backend.main - INFO - GET /api/wallet -> 200 (0.17s)
+2026-06-07 19:31:35,594 - backend.services.ocr_service - INFO - 开始 OCR 识别，图片大小: 421.7KB
+2026-06-07 19:31:41,687 - backend.main - INFO - GET /api/resume/list -> 200 (0.24s)
+2026-06-07 19:31:44,267 - backend.main - INFO - GET /api/knowledge/list -> 200 (0.29s)
+2026-06-07 19:31:44,427 - backend.main - INFO - GET /api/knowledge/stats -> 200 (0.14s)
+2026-06-07 19:31:49,267 - backend.main - INFO - GET /api/knowledge/96 -> 200 (0.08s)
+2026-06-07 19:31:57,134 - backend.routers.knowledge - INFO - 导出知识库: 93 条
+2026-06-07 19:31:57,142 - backend.main - INFO - GET /api/knowledge/export -> 200 (0.06s)
+2026-06-07 19:32:03,657 - backend.main - INFO - GET /api/knowledge/list -> 200 (0.24s)
+2026-06-07 19:32:03,664 - backend.main - INFO - GET /api/knowledge/stats -> 200 (0.24s)
+2026-06-07 19:32:04,449 - backend.main - INFO - GET /api/knowledge/list -> 200 (0.12s)
+2026-06-07 19:32:04,549 - backend.main - INFO - GET /api/knowledge/stats -> 200 (0.09s)
+2026-06-07 19:32:07,092 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-07 19:32:07,094 - backend.services.ocr_service - INFO - OCR 识别完成，识别文字长度: 1166 字符
+2026-06-07 19:32:07,097 - backend.routers.optimize - INFO - 预检 OCR 识别完成，提取 1166 字符
+2026-06-07 19:32:09,237 - backend.services.llm_service - INFO - 发送 LLM API 请求: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions, 模型: qwen3.7-max, 尝试: 1/4
+2026-06-07 19:32:09,639 - backend.main - INFO - GET /api/stats/dashboard -> 200 (0.23s)
+2026-06-07 19:32:16,697 - backend.main - INFO - GET /api/resume/12 -> 200 (0.07s)
+2026-06-07 19:32:35,291 - backend.main - INFO - GET /api/resume/12/export/docx -> 200 (0.16s)
+2026-06-07 19:32:40,168 - backend.main - INFO - GET /api/wallet -> 200 (0.20s)
+2026-06-07 19:32:40,420 - backend.main - INFO - GET /api/wallet/transactions -> 200 (0.09s)
+2026-06-07 19:32:40,569 - backend.main - INFO - GET /api/payment/orders -> 200 (0.14s)
+2026-06-07 19:32:45,144 - backend.services.payment_service - INFO - 创建充值订单: ORD20260607193245C7310697, 用户=6, 套餐=medium
+2026-06-07 19:32:45,147 - backend.main - INFO - POST /api/payment/create -> 201 (0.16s)
+2026-06-07 19:32:47,170 - backend.services.payment_service - INFO - 订单支付成功: ORD20260607193245C7310697, 充值 50 点
+2026-06-07 19:32:47,216 - backend.main - INFO - POST /api/payment/ORD20260607193245C7310697/confirm -> 200 (0.95s)
+2026-06-07 19:32:47,563 - backend.main - INFO - GET /api/wallet -> 200 (0.23s)
+2026-06-07 19:32:47,800 - backend.main - INFO - GET /api/wallet/transactions -> 200 (0.17s)
+2026-06-07 19:32:47,971 - backend.main - INFO - GET /api/payment/orders -> 200 (0.16s)
+2026-06-07 19:32:58,970 - backend.main - INFO - GET /api/auth/me -> 200 (0.06s)
+2026-06-07 19:32:59,173 - backend.main - INFO - GET /api/wallet -> 200 (0.09s)
+2026-06-07 19:33:02,041 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-07 19:33:02,044 - backend.services.llm_service - INFO - 收到 LLM API 响应: 状态码=200
+2026-06-07 19:33:02,049 - backend.main - INFO - POST /api/optimize/check -> 200 (86.58s)
+2026-06-07 19:33:04,953 - backend.main - INFO - GET /api/wallet -> 200 (0.12s)
+2026-06-07 19:33:14,834 - backend.routers.optimize - INFO - 收到优化请求: user_id=6, has_text=False, has_file=True, city=西安, strength=3
+2026-06-07 19:33:14,836 - backend.routers.optimize - INFO - 收到图片文件: b136621c-9010-4a70-8862-1c2351f43790.png, 类型: image/png, 大小: 431870 bytes
+2026-06-07 19:33:14,841 - backend.services.ocr_service - INFO - 开始 OCR 识别，图片大小: 421.7KB
+2026-06-07 19:33:36,515 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-07 19:33:36,519 - backend.services.ocr_service - INFO - OCR 识别完成，识别文字长度: 1168 字符
+2026-06-07 19:33:36,522 - backend.routers.optimize - INFO - OCR 识别成功，识别文字长度: 1168 字符
+2026-06-07 19:33:36,523 - backend.services.optimize_service - INFO - 开始优化流程: user_id=6, title=admin_20260607193336
+2026-06-07 19:33:36,585 - backend.services.payment_service - INFO - 消费点数: 用户=6, 数量=1, 描述=简历优化: admin_20260607193336
+2026-06-07 19:33:36,628 - backend.services.optimize_service - INFO - 正在调用 LLM API 优化简历...
+2026-06-07 19:33:36,630 - backend.services.llm_service - INFO - 调用 LLM 优化简历，模型: qwen3.7-max, 超时: 3000.0s
+2026-06-07 19:33:36,633 - backend.services.llm_service - INFO - 发送 LLM API 请求: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions, 模型: qwen3.7-max, 尝试: 1/4
+2026-06-07 19:35:45,628 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-07 19:35:45,653 - backend.services.llm_service - INFO - 收到 LLM API 响应: 状态码=200
+2026-06-07 19:35:45,657 - backend.services.llm_service - INFO - LLM 响应长度: 4920 字符
+2026-06-07 19:35:45,667 - backend.services.optimize_service - INFO - LLM API 调用完成，优化分数: 88.0
+2026-06-07 19:35:45,694 - backend.services.llm_service - INFO - 发送 LLM API 请求: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions, 模型: qwen3.7-max, 尝试: 1/4
+2026-06-07 19:36:28,799 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-07 19:36:28,819 - backend.services.llm_service - INFO - 收到 LLM API 响应: 状态码=200
+2026-06-07 19:36:28,855 - backend.services.optimize_service - INFO - 从简历 14 提取了 5 条知识点
+2026-06-07 19:36:29,278 - backend.services.optimize_service - INFO - 简历优化完成: ID=14, 分数=88.0, 知识点提取=5
+2026-06-07 19:36:29,313 - backend.main - INFO - POST /api/optimize -> 200 (194.57s)
+2026-06-07 19:36:31,399 - backend.main - INFO - GET /api/resume/14 -> 200 (0.63s)
+2026-06-07 19:37:26,478 - backend.main - INFO - GET /api/wallet -> 200 (0.13s)
+2026-06-07 19:37:31,351 - backend.main - INFO - GET /api/resume/list -> 200 (0.22s)
+2026-06-07 19:37:32,369 - backend.main - INFO - GET /api/resume/13 -> 200 (0.22s)
+2026-06-07 19:37:34,923 - backend.main - INFO - GET /api/wallet -> 200 (0.16s)
+2026-06-07 19:37:42,888 - backend.main - INFO - GET /api/resume/list -> 200 (0.44s)
+2026-06-07 19:37:44,024 - backend.main - INFO - GET /api/resume/9 -> 200 (0.14s)
+2026-06-07 19:37:45,238 - backend.main - INFO - GET /api/wallet -> 200 (0.17s)
+2026-06-07 19:37:47,498 - backend.main - INFO - GET /api/resume/list -> 200 (0.30s)
+2026-06-07 19:37:48,658 - backend.main - INFO - GET /api/resume/13 -> 200 (0.13s)
+2026-06-07 19:42:27,280 - backend.main - INFO - GET /api/wallet -> 200 (0.46s)
+2026-06-07 19:42:51,002 - backend.main - INFO - GET / -> 200 (0.66s)
+2026-06-07 19:42:53,591 - backend.main - INFO - GET /api/wallet -> 200 (0.08s)
+2026-06-07 19:44:51,261 - backend.routers.optimize - INFO - 收到优化请求: user_id=6, has_text=True, has_file=False, city=西安, strength=3
+2026-06-07 19:44:51,262 - backend.services.optimize_service - INFO - 开始优化流程: user_id=6, title=admin_20260607194451
+2026-06-07 19:44:51,331 - backend.services.payment_service - INFO - 消费点数: 用户=6, 数量=1, 描述=简历优化: admin_20260607194451
+2026-06-07 19:44:51,356 - backend.services.optimize_service - INFO - 正在调用 LLM API 优化简历...
+2026-06-07 19:44:51,358 - backend.services.llm_service - INFO - 调用 LLM 优化简历，模型: qwen3.7-max, 超时: 3000.0s
+2026-06-07 19:44:51,359 - backend.services.llm_service - INFO - 发送 LLM API 请求: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions, 模型: qwen3.7-max, 尝试: 1/4
+2026-06-07 19:47:07,182 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-07 19:47:07,195 - backend.services.llm_service - INFO - 收到 LLM API 响应: 状态码=200
+2026-06-07 19:47:07,248 - backend.services.llm_service - INFO - LLM 响应长度: 5087 字符
+2026-06-07 19:47:07,328 - backend.services.optimize_service - INFO - LLM API 调用完成，优化分数: 92.0
+2026-06-07 19:47:07,369 - backend.services.llm_service - INFO - 发送 LLM API 请求: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions, 模型: qwen3.7-max, 尝试: 1/4
+2026-06-07 19:48:05,883 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-07 19:48:05,886 - backend.services.llm_service - INFO - 收到 LLM API 响应: 状态码=200
+2026-06-07 19:48:05,893 - backend.services.optimize_service - INFO - 从简历 15 提取了 5 条知识点
+2026-06-07 19:48:05,934 - backend.services.optimize_service - INFO - 简历优化完成: ID=15, 分数=92.0, 知识点提取=5
+2026-06-07 19:48:05,937 - backend.main - INFO - POST /api/optimize -> 200 (194.73s)
+2026-06-07 19:48:07,291 - backend.main - INFO - GET /api/resume/15 -> 200 (0.14s)
+2026-06-07 19:49:16,646 - backend.services.llm_service - INFO - 发送 LLM API 请求: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions, 模型: qwen3.7-max, 尝试: 1/4
+2026-06-07 19:50:15,468 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-07 19:50:15,471 - backend.services.llm_service - INFO - 收到 LLM API 响应: 状态码=200
+2026-06-07 19:50:15,507 - backend.routers.optimize - INFO - 对话微调更新简历 15 的优化文本
+2026-06-07 19:50:15,508 - backend.main - INFO - POST /api/optimize/chat -> 200 (59.00s)
+2026-06-07 19:55:52,996 - backend.main - INFO - 正在关闭 AI 简历优化助手...
+2026-06-07 19:56:17,442 - backend.main - INFO - 正在启动 AI 简历优化助手...
+2026-06-07 19:56:17,466 - backend.main - INFO - 数据库初始化完成
+2026-06-07 19:57:05,314 - backend.main - INFO - GET /api/resume/list -> 200 (0.12s)
+2026-06-07 19:57:06,065 - backend.main - INFO - GET /api/resume/15 -> 200 (0.06s)
+2026-06-07 19:57:13,623 - backend.main - INFO - GET /api/wallet -> 200 (0.10s)
+2026-06-07 19:57:22,432 - backend.routers.optimize - INFO - 收到优化请求: user_id=6, has_text=True, has_file=False, city=西安, strength=3
+2026-06-07 19:57:22,434 - backend.services.optimize_service - INFO - 开始优化流程: user_id=6, title=admin_20260607195722
+2026-06-07 19:57:22,475 - backend.services.payment_service - INFO - 消费点数: 用户=6, 数量=1, 描述=简历优化: admin_20260607195722
+2026-06-07 19:57:22,494 - backend.services.optimize_service - INFO - 正在调用 LLM API 优化简历...
+2026-06-07 19:57:22,495 - backend.services.llm_service - INFO - 调用 LLM 优化简历，模型: qwen3.7-max, 超时: 3000.0s
+2026-06-07 19:57:24,555 - backend.services.llm_service - INFO - 发送 LLM API 请求: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions, 模型: qwen3.7-max, 尝试: 1/4
+2026-06-07 19:59:14,485 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-07 19:59:14,527 - backend.services.llm_service - INFO - 收到 LLM API 响应: 状态码=200
+2026-06-07 19:59:14,528 - backend.services.llm_service - INFO - LLM 响应长度: 4731 字符
+2026-06-07 19:59:14,530 - backend.services.optimize_service - INFO - LLM API 调用完成，优化分数: 88.0
+2026-06-07 19:59:14,570 - backend.services.llm_service - INFO - 发送 LLM API 请求: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions, 模型: qwen3.7-max, 尝试: 1/4
+2026-06-07 19:59:59,059 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-07 19:59:59,062 - backend.services.llm_service - INFO - 收到 LLM API 响应: 状态码=200
+2026-06-07 19:59:59,118 - backend.services.optimize_service - INFO - 从简历 16 提取了 5 条知识点
+2026-06-07 19:59:59,222 - backend.services.optimize_service - INFO - 简历优化完成: ID=16, 分数=88.0, 知识点提取=5
+2026-06-07 19:59:59,226 - backend.main - INFO - POST /api/optimize -> 200 (156.84s)
+2026-06-07 20:00:00,618 - backend.main - INFO - GET /api/resume/16 -> 200 (0.13s)
+2026-06-10 11:13:09,363 - backend.main - INFO - 正在启动 AI 简历优化助手...
+2026-06-10 11:13:09,377 - backend.main - INFO - 数据库初始化完成
+2026-06-10 11:13:09,667 - backend.main - INFO - GET / -> 200 (0.15s)
+2026-06-10 11:13:11,546 - backend.main - INFO - GET /api/wallet -> 401 (0.06s)
+2026-06-10 11:13:11,782 - backend.main - INFO - GET /favicon.ico -> 404 (0.00s)
+2026-06-10 11:13:17,620 - backend.services.auth_service - INFO - 用户登录成功: admin (ID: 6)
+2026-06-10 11:13:17,631 - backend.main - INFO - POST /api/auth/login -> 200 (1.20s)
+2026-06-10 11:13:17,918 - backend.main - INFO - GET /api/wallet -> 200 (0.18s)
+2026-06-10 11:13:25,564 - backend.main - INFO - GET /api/wallet -> 200 (0.20s)
+2026-06-10 11:13:25,792 - backend.main - INFO - GET /api/wallet/transactions -> 200 (0.17s)
+2026-06-10 11:13:25,837 - backend.main - INFO - GET /api/payment/orders -> 200 (0.21s)
+2026-06-10 11:13:27,222 - backend.services.payment_service - INFO - 创建充值订单: ORD20260610111327ADB971A3, 用户=6, 套餐=large
+2026-06-10 11:13:27,223 - backend.main - INFO - POST /api/payment/create -> 201 (0.28s)
+2026-06-10 11:13:29,406 - backend.services.payment_service - INFO - 订单支付成功: ORD20260610111327ADB971A3, 充值 100 点
+2026-06-10 11:13:29,406 - backend.main - INFO - POST /api/payment/ORD20260610111327ADB971A3/confirm -> 200 (0.24s)
+2026-06-10 11:13:29,474 - backend.main - INFO - GET /api/wallet -> 200 (0.05s)
+2026-06-10 11:13:29,576 - backend.main - INFO - GET /api/wallet/transactions -> 200 (0.09s)
+2026-06-10 11:13:29,577 - backend.main - INFO - GET /api/payment/orders -> 200 (0.09s)
+2026-06-10 11:13:29,834 - backend.services.payment_service - INFO - 创建充值订单: ORD20260610111329C3E7EA0C, 用户=6, 套餐=large
+2026-06-10 11:13:29,836 - backend.main - INFO - POST /api/payment/create -> 201 (0.06s)
+2026-06-10 11:13:30,877 - backend.services.payment_service - INFO - 订单支付成功: ORD20260610111329C3E7EA0C, 充值 100 点
+2026-06-10 11:13:30,878 - backend.main - INFO - POST /api/payment/ORD20260610111329C3E7EA0C/confirm -> 200 (0.23s)
+2026-06-10 11:13:30,945 - backend.main - INFO - GET /api/wallet -> 200 (0.04s)
+2026-06-10 11:13:31,133 - backend.main - INFO - GET /api/wallet/transactions -> 200 (0.16s)
+2026-06-10 11:13:31,139 - backend.main - INFO - GET /api/payment/orders -> 200 (0.17s)
+2026-06-10 11:13:31,422 - backend.main - INFO - GET /api/wallet -> 200 (0.08s)
+2026-06-10 11:16:17,634 - backend.routers.optimize - INFO - 收到优化请求: user_id=6, has_text=False, has_file=True, city=None, strength=3
+2026-06-10 11:16:17,637 - backend.routers.optimize - INFO - 收到图片文件: 9cb8ab34-e581-4d83-a4b1-8309d0b9d5ff.png, 类型: image/png, 大小: 420554 bytes
+2026-06-10 11:16:17,645 - backend.services.ocr_service - INFO - 开始 OCR 识别，图片大小: 410.7KB
+2026-06-10 11:16:50,266 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 11:16:50,276 - backend.services.ocr_service - INFO - OCR 识别完成，识别文字长度: 766 字符
+2026-06-10 11:16:50,286 - backend.routers.optimize - INFO - OCR 识别成功，识别文字长度: 766 字符
+2026-06-10 11:16:50,288 - backend.services.optimize_service - INFO - 开始优化流程: user_id=6, title=admin_20260610111650
+2026-06-10 11:16:50,394 - backend.services.payment_service - INFO - 消费点数: 用户=6, 数量=1, 描述=简历优化: admin_20260610111650
+2026-06-10 11:16:50,464 - backend.services.optimize_service - INFO - 正在调用 LLM API 优化简历...
+2026-06-10 11:16:50,465 - backend.services.llm_service - INFO - 调用 LLM 优化简历，模型: qwen3.7-max, 超时: 3000.0s
+2026-06-10 11:16:56,423 - backend.services.llm_service - INFO - 发送 LLM API 请求: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions, 模型: qwen3.7-max, 尝试: 1/4
+2026-06-10 11:16:59,519 - backend.main - INFO - GET /api/wallet -> 200 (0.18s)
+2026-06-10 11:16:59,772 - backend.main - INFO - GET /api/wallet/transactions -> 200 (0.21s)
+2026-06-10 11:16:59,990 - backend.main - INFO - GET /api/payment/orders -> 200 (0.19s)
+2026-06-10 11:17:04,398 - backend.main - INFO - GET /api/resume/list -> 200 (0.23s)
+2026-06-10 11:17:07,320 - backend.main - INFO - GET /api/knowledge/stats -> 200 (0.44s)
+2026-06-10 11:17:07,324 - backend.main - INFO - GET /api/knowledge/list -> 200 (0.37s)
+2026-06-10 11:17:09,721 - backend.main - INFO - GET /api/resume/list -> 200 (0.15s)
+2026-06-10 11:17:10,884 - backend.main - INFO - GET /api/wallet -> 200 (0.14s)
+2026-06-10 11:17:12,396 - backend.main - INFO - GET /api/resume/list -> 200 (0.23s)
+2026-06-10 11:17:15,062 - backend.main - INFO - GET /api/resume/5 -> 200 (0.06s)
+2026-06-10 11:17:18,267 - backend.main - INFO - GET /api/resume/list -> 200 (0.15s)
+2026-06-10 11:17:26,157 - backend.main - INFO - GET /api/wallet -> 200 (0.08s)
+2026-06-10 11:18:56,583 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 11:18:56,591 - backend.services.llm_service - INFO - 收到 LLM API 响应: 状态码=200
+2026-06-10 11:18:56,592 - backend.services.llm_service - INFO - LLM 响应长度: 7522 字符
+2026-06-10 11:18:56,597 - backend.services.optimize_service - INFO - LLM API 调用完成，优化分数: 76.0
+2026-06-10 11:18:56,619 - backend.services.llm_service - INFO - 发送 LLM API 请求: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions, 模型: qwen3.7-max, 尝试: 1/4
+2026-06-10 11:19:32,087 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 11:19:32,096 - backend.services.llm_service - INFO - 收到 LLM API 响应: 状态码=200
+2026-06-10 11:19:32,146 - backend.services.optimize_service - INFO - 从简历 17 提取了 6 条知识点
+2026-06-10 11:19:32,346 - backend.services.optimize_service - INFO - 简历优化完成: ID=17, 分数=76.0, 知识点提取=6
+2026-06-10 11:19:32,355 - backend.main - INFO - POST /api/optimize -> 200 (194.92s)
+2026-06-10 11:19:33,893 - backend.main - INFO - GET /api/resume/17 -> 200 (0.11s)
+2026-06-10 11:19:45,409 - backend.main - INFO - GET /api/resume/list -> 200 (0.09s)
+2026-06-10 11:19:48,146 - backend.main - INFO - GET /api/wallet -> 200 (0.07s)
+2026-06-10 11:19:54,012 - backend.routers.optimize - INFO - 收到优化请求: user_id=6, has_text=False, has_file=True, city=None, strength=3
+2026-06-10 11:19:54,013 - backend.routers.optimize - INFO - 收到图片文件: 9cb8ab34-e581-4d83-a4b1-8309d0b9d5ff.png, 类型: image/png, 大小: 420554 bytes
+2026-06-10 11:19:54,019 - backend.services.ocr_service - INFO - 开始 OCR 识别，图片大小: 410.7KB
+2026-06-10 11:20:03,660 - backend.main - INFO - GET /api/resume/list -> 200 (0.09s)
+2026-06-10 11:20:05,942 - backend.main - INFO - GET /api/resume/14 -> 200 (0.22s)
+2026-06-10 11:20:08,734 - backend.main - INFO - GET /api/resume/list -> 200 (0.10s)
+2026-06-10 11:20:09,842 - backend.main - INFO - GET /api/resume/15 -> 200 (0.17s)
+2026-06-10 11:20:11,034 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 11:20:11,039 - backend.services.ocr_service - INFO - OCR 识别完成，识别文字长度: 762 字符
+2026-06-10 11:20:11,041 - backend.routers.optimize - INFO - OCR 识别成功，识别文字长度: 762 字符
+2026-06-10 11:20:11,043 - backend.services.optimize_service - INFO - 开始优化流程: user_id=6, title=admin_20260610112011
+2026-06-10 11:20:11,082 - backend.services.payment_service - INFO - 消费点数: 用户=6, 数量=1, 描述=简历优化: admin_20260610112011
+2026-06-10 11:20:11,106 - backend.services.optimize_service - INFO - 正在调用 LLM API 优化简历...
+2026-06-10 11:20:11,107 - backend.services.llm_service - INFO - 调用 LLM 优化简历，模型: qwen3.7-max, 超时: 3000.0s
+2026-06-10 11:20:11,108 - backend.services.llm_service - INFO - 发送 LLM API 请求: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions, 模型: qwen3.7-max, 尝试: 1/4
+2026-06-10 11:20:19,925 - backend.main - INFO - GET /api/wallet -> 200 (0.13s)
+2026-06-10 11:22:14,463 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 11:22:14,488 - backend.services.llm_service - INFO - 收到 LLM API 响应: 状态码=200
+2026-06-10 11:22:14,489 - backend.services.llm_service - INFO - LLM 响应长度: 3979 字符
+2026-06-10 11:22:14,489 - backend.services.optimize_service - INFO - LLM API 调用完成，优化分数: 88.0
+2026-06-10 11:22:14,492 - backend.services.llm_service - INFO - 发送 LLM API 请求: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions, 模型: qwen3.7-max, 尝试: 1/4
+2026-06-10 11:22:44,922 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 11:22:44,927 - backend.services.llm_service - INFO - 收到 LLM API 响应: 状态码=200
+2026-06-10 11:22:44,936 - backend.services.llm_service - ERROR - 解析知识提取结果失败: Expecting ',' delimiter: line 40 column 75 (char 1925), 原始响应: ```json
+{
+  "patterns": [
+    {
+      "type": "quantification",
+      "title": "数据量化增强说服力",
+      "content": "将模糊的工作描述转化为具体的数字指标，包括处理量、准确率、效率提升百分比、参与人数等，让HR能直观评估候选人的工作规模与成果。",
+      "before_example": "负责生产组前层金属层各项目数据管控，如HTO，THK，TP等。",
+      "after_example": "主导前层金属层生产数据的日常监控与分析，涵盖 HTO、THK、TP 等核心指标，每日处理并核对超 1000 条生产数据，确保数据准确率达 99.9%，为生产良率提升提供可靠的数据支撑。",
+      "tags": ["数据量化", "结果导向", "指标呈现"]
+    },
+    {
+      "type": "star_rewrite",
+      "title": "STAR法则重构经历描述",
+      "content": "使用STAR法则（情境-任务-行动-结果）重写经历，以强动词开头，描述具体行动，并关联可衡量的业务成果，避免流水账式罗列。",
+      "before_example": "负责设备组处理设备Down，NG，PM，点检，漏效处理。",
+      "after_example": "协同设备组处理机台 Down 机、NG（不良品）及 PM（预防性维护）等异常事件，建立设备点检与漏效处理标准流程，将设备异常响应时间缩短 20%，有效保障产线平稳运行。",
+      "tags": ["STAR法则", "行动动词", "成果关联"]
+    },
+    {
+      "type": "structure",
+      "title": "模块重组与层级优化",
+      "content": "将校园经历与工作实践合并为统一板块，按相关性排序；技能模块按类别分组并补充专业描述；联系方式整合为单行节省空间；自我评价从空泛形容词改为与岗位匹配的能力总结。",
+      "before_example": "工作积极认真，细心负责，善于学习，待人热心，有很强的事业心、进取心。具有优秀的思维、沟通和学习能力，热爱团队工作。",
+      "after_example": "具备扎实的计算机专业基础与半年大型面板制造企业数据管控经验。熟练掌握 Python、Java 等编程语言及数据库操作，具备较强的数据分析与异常排查能力。工作严谨细致，拥有出色的跨部门沟通与团队协作能力。",
+      "tags": ["结构优化", "模块整合", "自我评价重写"]
+    },
+    {
+      "type": "keyword_match",
+      "title": "技能描述专业化与纠错",
+      "content": "修正工具名称拼写错误（Nautica→Navicat），补充隐含技能（如SQL、数据透视表），为每项技能添加应用场景说明，使技能描述更专业且与目标岗位关键词匹配。",
+      "before_example": "专业技能：熟练C++，Java，Python，Nautica。办公技能：熟练使用Office，Xmind，Photoshop。",
+      "after_example": "编程语言：熟练掌握 Python、C++、Java，具备良好的面向对象编程思想与代码规范。数据库与工具：熟练使用 SQL 进行数据查询与分析，掌握 Navicat 等数据库管理工具。办公与设计：精通 Office 办公软件（Excel 数据透视表、函数处理）。",
+      "tags": ["关键词匹配", "技能分类", "拼写纠错"]
+    },
+    {
+      "type": "quantification",
+      "title": "荣誉与晋升的对比量化",
+      "content": "对晋升经历和荣誉进行横向对比量化，添加排名百分比、获奖数量等参照信息，突出个人在同期中的竞争优势。",
+      "before_example": "晋升经历，职级3-1升至3-2。获得校级奖学金，第一、二课堂奖学金，三好学生，优秀班干部。",
+      "after_example": "职级由 3-1 破格晋升至 3-2（位列同期前 10%）。连续荣获校级奖学金、第一/二课堂奖学金及"三好学生"、"优秀班干部"等 4 项校级荣誉。",
+      "tags": ["对比量化", "竞争优势", "荣誉整合"]
+    }
+  ],
+  "jd_keywords": [
+    "数据分析",
+    "Python",
+    "Java",
+    "SQL",
+    "数据库",
+    "数据管控",
+    "异常排查",
+    "流程优化",
+    "团队协作",
+    "生产监控"
+  ],
+  "industry": "半导体/面板制造",
+  "job_level": "junior"
+}
+```
+2026-06-10 11:22:44,955 - backend.services.optimize_service - INFO - 从简历 18 提取了 0 条知识点
+2026-06-10 11:22:45,106 - backend.services.optimize_service - INFO - 简历优化完成: ID=18, 分数=88.0, 知识点提取=0
+2026-06-10 11:22:45,108 - backend.main - INFO - POST /api/optimize -> 200 (171.16s)
+2026-06-10 11:22:46,416 - backend.main - INFO - GET /api/resume/18 -> 200 (0.13s)
+2026-06-10 22:49:45,500 - backend.main - INFO - 正在启动 AI 简历优化助手...
+2026-06-10 22:49:45,543 - backend.main - INFO - 数据库初始化完成
+2026-06-10 22:49:46,106 - backend.main - INFO - GET / -> 200 (0.10s)
+2026-06-10 22:49:47,779 - backend.main - INFO - GET /api/wallet -> 200 (0.56s)
+2026-06-10 22:49:47,811 - backend.main - INFO - GET /favicon.ico -> 404 (0.00s)
+2026-06-10 22:50:14,409 - backend.services.ocr_service - INFO - 开始 OCR 识别，图片大小: 421.7KB
+2026-06-10 22:50:31,120 - backend.main - INFO - GET /api/wallet -> 200 (0.11s)
+2026-06-10 22:50:31,458 - backend.main - INFO - GET /api/wallet/transactions -> 200 (0.24s)
+2026-06-10 22:50:31,600 - backend.main - INFO - GET /api/payment/orders -> 200 (0.12s)
+2026-06-10 22:50:32,292 - backend.services.payment_service - INFO - 创建充值订单: ORD2026061022503211E82BB8, 用户=6, 套餐=large
+2026-06-10 22:50:32,293 - backend.main - INFO - POST /api/payment/create -> 201 (0.14s)
+2026-06-10 22:50:33,540 - backend.services.payment_service - INFO - 订单支付成功: ORD2026061022503211E82BB8, 充值 100 点
+2026-06-10 22:50:33,542 - backend.main - INFO - POST /api/payment/ORD2026061022503211E82BB8/confirm -> 200 (0.34s)
+2026-06-10 22:50:33,744 - backend.main - INFO - GET /api/wallet -> 200 (0.11s)
+2026-06-10 22:50:33,907 - backend.main - INFO - GET /api/wallet/transactions -> 200 (0.11s)
+2026-06-10 22:50:33,911 - backend.main - INFO - GET /api/payment/orders -> 200 (0.12s)
+2026-06-10 22:50:34,027 - backend.services.payment_service - INFO - 创建充值订单: ORD20260610225033BF1A986E, 用户=6, 套餐=large
+2026-06-10 22:50:34,034 - backend.main - INFO - POST /api/payment/create -> 201 (0.11s)
+2026-06-10 22:50:35,119 - backend.services.payment_service - INFO - 订单支付成功: ORD20260610225033BF1A986E, 充值 100 点
+2026-06-10 22:50:35,122 - backend.main - INFO - POST /api/payment/ORD20260610225033BF1A986E/confirm -> 200 (0.26s)
+2026-06-10 22:50:35,311 - backend.main - INFO - GET /api/wallet -> 200 (0.13s)
+2026-06-10 22:50:35,596 - backend.main - INFO - GET /api/wallet/transactions -> 200 (0.10s)
+2026-06-10 22:50:35,799 - backend.main - INFO - GET /api/payment/orders -> 200 (0.18s)
+2026-06-10 22:50:37,721 - backend.main - INFO - GET /api/wallet -> 200 (0.11s)
+2026-06-10 22:50:45,033 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 22:50:45,050 - backend.services.ocr_service - INFO - OCR 识别完成，识别文字长度: 1168 字符
+2026-06-10 22:50:45,083 - backend.routers.optimize - INFO - 预检 OCR 识别完成，提取 1168 字符
+2026-06-10 22:50:52,419 - backend.services.llm_service - INFO - 发送 LLM API 请求: https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions, 模型: qwen3.7-max, 尝试: 1/4
+2026-06-10 22:51:30,848 - httpx - INFO - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-10 22:51:30,853 - backend.services.llm_service - INFO - 收到 LLM API 响应: 状态码=200
+2026-06-10 22:51:30,874 - backend.main - INFO - POST /api/optimize/check -> 200 (76.54s)
+2026-06-10 22:51:57,446 - backend.main - INFO - GET /api/resume/list -> 200 (0.05s)
+2026-06-10 22:51:58,875 - backend.main - INFO - GET /api/resume/14 -> 200 (0.11s)
+2026-06-10 23:05:26,143 - backend.main - INFO - 正在关闭 AI 简历优化助手...
+2026-06-11 03:05:48,144 - backend.main - INFO - 正在启动 AI 简历优化助手...
+2026-06-11 03:05:48,155 - backend.main - INFO - 数据库初始化完成
+2026-06-11 03:07:16,989 - backend.services.auth_service - INFO - 用户登录成功: admin (ID: 6)
+2026-06-11 03:07:17,120 - backend.main - INFO - POST /api/auth/login -> 200 (0.74s)
+2026-06-11 03:07:17,589 - backend.main - INFO - GET /api/wallet -> 200 (0.33s)
+2026-06-11 03:08:21,840 - backend.main - INFO - GET /api/resume/list -> 200 (0.18s)
+2026-06-11 03:08:23,580 - backend.main - INFO - GET /api/resume/16 -> 200 (0.06s)
+2026-06-11 03:09:30,221 - backend.main - INFO - GET /api/resume/list -> 200 (0.07s)
+2026-06-11 03:10:04,694 - backend.main - INFO - GET /api/knowledge/stats -> 200 (0.35s)
+2026-06-11 03:10:04,780 - backend.main - INFO - GET /api/knowledge/list -> 200 (0.08s)
+2026-06-11 03:11:17,920 - backend.main - INFO - GET /api/stats/dashboard -> 200 (0.22s)
+2026-06-11 03:11:32,920 - backend.main - INFO - GET /api/wallet -> 200 (0.04s)
+2026-06-11 03:11:33,125 - backend.main - INFO - GET /api/wallet/transactions -> 200 (0.13s)
+2026-06-11 03:11:33,268 - backend.main - INFO - GET /api/payment/orders -> 200 (0.13s)
+2026-06-11 03:12:20,798 - backend.main - INFO - GET /api/auth/me -> 200 (0.05s)
+2026-06-11 03:12:20,920 - backend.main - INFO - GET /api/wallet -> 200 (0.09s)
+2026-06-11 03:12:33,607 - backend.main - INFO - GET /api/stats/dashboard -> 200 (0.06s)
+2026-06-11 03:25:23,866 - backend.main - INFO - GET /api/knowledge/list -> 200 (0.17s)
+2026-06-11 03:25:23,868 - backend.main - INFO - GET /api/knowledge/stats -> 200 (0.16s)
+2026-06-11 03:26:55,933 - backend.main - INFO - GET /api/wallet -> 200 (0.05s)
+2026-06-11 03:26:56,129 - backend.main - INFO - GET /api/wallet/transactions -> 200 (0.13s)
+2026-06-11 03:26:56,332 - backend.main - INFO - GET /api/payment/orders -> 200 (0.19s)
+2026-06-11 03:28:18,291 - backend.main - INFO - 正在关闭 AI 简历优化助手...
